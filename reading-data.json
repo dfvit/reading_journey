@@ -207,14 +207,6 @@
    "n": 3,
    "g": "F",
    "p": 400
-  },
-  {
-   "t": "Dune",
-   "a": "Frank Herbert",
-   "s": "Dune",
-   "n": 1,
-   "g": "S",
-   "p": 658
   }
  ],
  "rd": {
@@ -700,7 +692,6 @@
    "y": 2031,
    "m": 3,
    "k": [
-    "DuneFrank Herbert",
     "StalinSimon Sebag Montefiore",
     "The Tombs of AtuanUrsula K. Le Guin"
    ]
