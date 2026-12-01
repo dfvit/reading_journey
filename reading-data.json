@@ -191,6 +191,14 @@
    "n": 1,
    "g": "F",
    "p": 322
+  },
+  {
+   "t": "The Girl in the Tower",
+   "a": "Katherine Arden",
+   "s": "Winternight",
+   "n": 2,
+   "g": "F",
+   "p": 384
   }
  ],
  "rd": {
@@ -703,18 +711,18 @@
    "y": 2031,
    "m": 6,
    "k": [
-    "Fool's QuestRobin Hobb",
+    "The Girl in the TowerKatherine Arden",
     "Children of MemoryAdrian Tchaikovsky",
-    "Sources of PowerGary Klein"
+    "Bury My Heart at Wounded KneeDee Brown"
    ]
   },
   {
    "y": 2031,
    "m": 7,
    "k": [
-    "The Wolves of WarJohn Gwynne",
+    "Fool's QuestRobin Hobb",
     "The Other ValleyScott Alexander Howard",
-    "Bury My Heart at Wounded KneeDee Brown"
+    "Memory RescueDaniel G. Amen"
    ]
   },
   {
@@ -722,7 +730,7 @@
    "m": 8,
    "k": [
     "The Count of Monte CristoAlexandre Dumas",
-    "Memory RescueDaniel G. Amen",
+    "Sources of PowerGary Klein",
     "The Tombs of AtuanUrsula K. Le Guin"
    ]
   },
@@ -731,7 +739,7 @@
    "m": 9,
    "k": [
     "Children of StrifeAdrian Tchaikovsky",
-    "Assassin's FateRobin Hobb",
+    "Empire of the VampireJay Kristoff",
     "Into Thin AirJon Krakauer"
    ]
   },
@@ -739,17 +747,17 @@
    "y": 2031,
    "m": 10,
    "k": [
-    "Empire of the VampireJay Kristoff",
+    "Assassin's FateRobin Hobb",
     "The Farthest ShoreUrsula K. Le Guin",
-    "Consider PhlebasIain M. Banks"
+    "The Story of BirdsSteve Brusatte"
    ]
   },
   {
    "y": 2031,
    "m": 11,
    "k": [
-    "Blood Over Bright HavenM. L. Wang",
-    "The Story of BirdsSteve Brusatte",
+    "Empire of the DamnedJay Kristoff",
+    "Carthage: A New HistoryEve MacDonald",
     "Rendezvous with RamaArthur C. Clarke"
    ]
   },
@@ -757,167 +765,174 @@
    "y": 2032,
    "m": 0,
    "k": [
-    "Carthage: A New HistoryEve MacDonald",
-    "Empire of the DamnedJay Kristoff",
-    "The Player of GamesIain M. Banks"
+    "Biological WarAnnie Jacobsen",
+    "TehanuUrsula K. Le Guin",
+    "Empire of SilenceChristopher Ruocchio"
    ]
   },
   {
    "y": 2032,
    "m": 1,
    "k": [
-    "TehanuUrsula K. Le Guin",
-    "Empire of SilenceChristopher Ruocchio",
-    "SPQRMary Beard"
+    "Empire of the DawnJay Kristoff",
+    "Consider PhlebasIain M. Banks",
+    "A Wizard of EarthseaUrsula K. Le Guin"
    ]
   },
   {
    "y": 2032,
    "m": 2,
    "k": [
-    "Empire of the DawnJay Kristoff",
-    "Use of WeaponsIain M. Banks",
-    "Biological WarAnnie Jacobsen"
+    "Tales From EarthseaUrsula K. Le Guin",
+    "Howling DarkChristopher Ruocchio",
+    "SPQRMary Beard"
    ]
   },
   {
    "y": 2032,
    "m": 3,
    "k": [
-    "Howling DarkChristopher Ruocchio",
-    "Tales From EarthseaUrsula K. Le Guin",
-    "The Fifth SeasonN. K. Jemisin"
+    "The Player of GamesIain M. Banks",
+    "The Wolves of WarJohn Gwynne",
+    "Blood Over Bright HavenM. L. Wang"
    ]
   },
   {
    "y": 2032,
    "m": 4,
    "k": [
-    "BabelR. F. Kuang",
-    "The State of the ArtIain M. Banks",
-    "A Wizard of EarthseaUrsula K. Le Guin"
+    "The Other WindUrsula K. Le Guin",
+    "Demon in WhiteChristopher Ruocchio",
+    "The Fifth SeasonN. K. Jemisin"
    ]
   },
   {
    "y": 2032,
    "m": 5,
    "k": [
-    "Demon in WhiteChristopher Ruocchio",
-    "The Obelisk GateN. K. Jemisin",
-    "The Other WindUrsula K. Le Guin"
+    "Use of WeaponsIain M. Banks",
+    "Blood of ElvesAndrzej Sapkowski",
+    "BabelR. F. Kuang"
    ]
   },
   {
    "y": 2032,
    "m": 6,
    "k": [
-    "ExcessionIain M. Banks",
-    "Blood of ElvesAndrzej Sapkowski",
-    "The Shadow of What Was LostJames Islington"
+    "Kingdoms of DeathChristopher Ruocchio",
+    "The Obelisk GateN. K. Jemisin",
+    "The State of the ArtIain M. Banks"
    ]
   },
   {
    "y": 2032,
    "m": 7,
    "k": [
-    "The Stone SkyN. K. Jemisin",
-    "Kingdoms of DeathChristopher Ruocchio",
-    "The Daughters' WarChristopher Buehlman"
+    "The Time of ContemptAndrzej Sapkowski",
+    "ExcessionIain M. Banks",
+    "The Shadow of What Was LostJames Islington"
    ]
   },
   {
    "y": 2032,
    "m": 8,
    "k": [
-    "The Time of ContemptAndrzej Sapkowski",
-    "InversionsIain M. Banks",
-    "An Echo of Things to ComeJames Islington"
+    "Ashes of ManChristopher Ruocchio",
+    "The Stone SkyN. K. Jemisin",
+    "The Daughters' WarChristopher Buehlman"
    ]
   },
   {
    "y": 2032,
    "m": 9,
    "k": [
-    "The Blacktongue ThiefChristopher Buehlman",
-    "Ashes of ManChristopher Ruocchio",
-    "Look to WindwardIain M. Banks"
+    "Baptism of FireAndrzej Sapkowski",
+    "InversionsIain M. Banks",
+    "An Echo of Things to ComeJames Islington"
    ]
   },
   {
    "y": 2032,
    "m": 10,
    "k": [
-    "The Light of All That FallsJames Islington",
-    "Baptism of FireAndrzej Sapkowski",
-    "The Thrice-Bound FoolChristopher Buehlman"
+    "The Blacktongue ThiefChristopher Buehlman",
+    "Disquiet GodsChristopher Ruocchio",
+    "The Tower of SwallowsAndrzej Sapkowski"
    ]
   },
   {
    "y": 2032,
    "m": 11,
    "k": [
-    "The Will of the ManyJames Islington",
-    "MatterIain M. Banks",
-    "MaliceJohn Gwynne"
+    "The Light of All That FallsJames Islington",
+    "Look to WindwardIain M. Banks",
+    "The Thrice-Bound FoolChristopher Buehlman"
    ]
   },
   {
    "y": 2033,
    "m": 0,
    "k": [
-    "Disquiet GodsChristopher Ruocchio",
-    "The Tower of SwallowsAndrzej Sapkowski",
-    "The Name of the WindPatrick Rothfuss"
+    "The Lady of the LakeAndrzej Sapkowski",
+    "Shadows Upon TimeChristopher Ruocchio",
+    "MaliceJohn Gwynne"
    ]
   },
   {
    "y": 2033,
    "m": 1,
    "k": [
-    "The Strength of the FewJames Islington",
-    "Surface DetailIain M. Banks",
-    "ValourJohn Gwynne"
+    "The Will of the ManyJames Islington",
+    "MatterIain M. Banks",
+    "The Name of the WindPatrick Rothfuss"
    ]
   },
   {
    "y": 2033,
    "m": 2,
    "k": [
-    "The Lady of the LakeAndrzej Sapkowski",
-    "Shadows Upon TimeChristopher Ruocchio",
-    "The Wise Man's FearPatrick Rothfuss"
+    "ValourJohn Gwynne",
+    "Season of StormsAndrzej Sapkowski",
+    "Surface DetailIain M. Banks"
    ]
   },
   {
    "y": 2033,
    "m": 3,
    "k": [
+    "The Strength of the FewJames Islington",
     "The Hydrogen SonataIain M. Banks",
-    "RuinJohn Gwynne",
-    "The Slow Regard of Silent ThingsPatrick Rothfuss"
+    "The Wise Man's FearPatrick Rothfuss"
    ]
   },
   {
    "y": 2033,
    "m": 4,
    "k": [
-    "Season of StormsAndrzej Sapkowski",
-    "WrathJohn Gwynne",
-    "The Narrow Road Between DesiresPatrick Rothfuss"
+    "Crossroads of RavensAndrzej Sapkowski",
+    "RuinJohn Gwynne",
+    "The Slow Regard of Silent ThingsPatrick Rothfuss"
    ]
   },
   {
    "y": 2033,
    "m": 5,
    "k": [
-    "The Lightning TreePatrick Rothfuss",
-    "A Time of DreadJohn Gwynne",
-    "Crossroads of RavensAndrzej Sapkowski"
+    "WrathJohn Gwynne",
+    "The Narrow Road Between DesiresPatrick Rothfuss"
    ]
   },
   {
    "y": 2033,
    "m": 6,
+   "k": [
+    "The Lightning TreePatrick Rothfuss",
+    "A Time of DreadJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2033,
+   "m": 7,
    "k": [
     "A Time of BloodJohn Gwynne",
     "How Old Holly Came to BePatrick Rothfuss"
@@ -925,28 +940,28 @@
   },
   {
    "y": 2033,
-   "m": 7,
+   "m": 8,
    "k": [
     "A Time of CourageJohn Gwynne"
    ]
   },
   {
    "y": 2033,
-   "m": 8,
+   "m": 9,
    "k": [
     "The Shadow of the GodsJohn Gwynne"
    ]
   },
   {
    "y": 2033,
-   "m": 9,
+   "m": 10,
    "k": [
     "The Hunger of the GodsJohn Gwynne"
    ]
   },
   {
    "y": 2033,
-   "m": 10,
+   "m": 11,
    "k": [
     "The Fury of the GodsJohn Gwynne"
    ]
