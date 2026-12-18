@@ -231,6 +231,14 @@
    "n": 0,
    "g": "N",
    "p": 538
+  },
+  {
+   "t": "Challenger: A True Story of Heroism and Disaster on the Edge of Space",
+   "a": "Adam Higginbotham",
+   "s": "",
+   "n": 0,
+   "g": "N",
+   "p": 563
   }
  ],
  "rd": {
@@ -789,7 +797,7 @@
    "m": 11,
    "k": [
     "Sharp EndsJoe Abercrombie",
-    "The Story of BirdsSteve Brusatte",
+    "Challenger: A True Story of Heroism and Disaster on the Edge of SpaceAdam Higginbotham",
     "The Tower of SwallowsAndrzej Sapkowski"
    ]
   },
@@ -797,7 +805,7 @@
    "y": 2032,
    "m": 0,
    "k": [
-    "Biological WarAnnie Jacobsen",
+    "The Story of BirdsSteve Brusatte",
     "The Farthest ShoreUrsula K. Le Guin",
     "Empire of SilenceChristopher Ruocchio"
    ]
@@ -808,7 +816,7 @@
    "k": [
     "The Lady of the LakeAndrzej Sapkowski",
     "A Little HatredJoe Abercrombie",
-    "Rendezvous with RamaArthur C. Clarke"
+    "Biological WarAnnie Jacobsen"
    ]
   },
   {
@@ -824,27 +832,27 @@
    "y": 2032,
    "m": 3,
    "k": [
+    "Rendezvous with RamaArthur C. Clarke",
     "The Trouble with PeaceJoe Abercrombie",
-    "Consider PhlebasIain M. Banks",
-    "Season of StormsAndrzej Sapkowski"
+    "Blood Over Bright HavenM. L. Wang"
    ]
   },
   {
    "y": 2032,
    "m": 4,
    "k": [
-    "Tales From EarthseaUrsula K. Le Guin",
+    "Season of StormsAndrzej Sapkowski",
     "Demon in WhiteChristopher Ruocchio",
-    "BabelR. F. Kuang"
+    "Tales From EarthseaUrsula K. Le Guin"
    ]
   },
   {
    "y": 2032,
    "m": 5,
    "k": [
-    "The Player of GamesIain M. Banks",
     "The Wisdom of CrowdsJoe Abercrombie",
-    "Crossroads of RavensAndrzej Sapkowski"
+    "Consider PhlebasIain M. Banks",
+    "BabelR. F. Kuang"
    ]
   },
   {
@@ -852,8 +860,8 @@
    "m": 6,
    "k": [
     "Kingdoms of DeathChristopher Ruocchio",
-    "The Other WindUrsula K. Le Guin",
-    "Blood Over Bright HavenM. L. Wang"
+    "Crossroads of RavensAndrzej Sapkowski",
+    "The Other WindUrsula K. Le Guin"
    ]
   },
   {
@@ -861,7 +869,7 @@
    "m": 7,
    "k": [
     "The Great Change (and Other Lies)Joe Abercrombie",
-    "Use of WeaponsIain M. Banks",
+    "The Player of GamesIain M. Banks",
     "The Shadow of What Was LostJames Islington"
    ]
   },
@@ -878,7 +886,7 @@
    "y": 2032,
    "m": 9,
    "k": [
-    "The State of the ArtIain M. Banks",
+    "Use of WeaponsIain M. Banks",
     "An Echo of Things to ComeJames Islington",
     "The Blacktongue ThiefChristopher Buehlman"
    ]
@@ -897,7 +905,7 @@
    "m": 11,
    "k": [
     "The Thrice-Bound FoolChristopher Buehlman",
-    "ExcessionIain M. Banks",
+    "The State of the ArtIain M. Banks",
     "The Light of All That FallsJames Islington"
    ]
   },
@@ -915,7 +923,7 @@
    "m": 1,
    "k": [
     "The Will of the ManyJames Islington",
-    "InversionsIain M. Banks",
+    "ExcessionIain M. Banks",
     "The Name of the WindPatrick Rothfuss"
    ]
   },
@@ -925,7 +933,7 @@
    "k": [
     "ValourJohn Gwynne",
     "Cello’s GateMaurice Africh",
-    "Look to WindwardIain M. Banks"
+    "InversionsIain M. Banks"
    ]
   },
   {
@@ -933,7 +941,7 @@
    "m": 3,
    "k": [
     "The Strength of the FewJames Islington",
-    "MatterIain M. Banks",
+    "Look to WindwardIain M. Banks",
     "The Wise Man's FearPatrick Rothfuss"
    ]
   },
@@ -942,7 +950,7 @@
    "m": 4,
    "k": [
     "RuinJohn Gwynne",
-    "Surface DetailIain M. Banks",
+    "MatterIain M. Banks",
     "The Slow Regard of Silent ThingsPatrick Rothfuss"
    ]
   },
@@ -950,7 +958,7 @@
    "y": 2033,
    "m": 5,
    "k": [
-    "The Hydrogen SonataIain M. Banks",
+    "Surface DetailIain M. Banks",
     "WrathJohn Gwynne",
     "The Narrow Road Between DesiresPatrick Rothfuss"
    ]
@@ -959,6 +967,7 @@
    "y": 2033,
    "m": 6,
    "k": [
+    "The Hydrogen SonataIain M. Banks",
     "The Lightning TreePatrick Rothfuss",
     "A Time of DreadJohn Gwynne"
    ]
