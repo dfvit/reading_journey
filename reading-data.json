@@ -247,6 +247,14 @@
    "n": 1,
    "g": "H",
    "p": 1152
+  },
+  {
+   "t": "Tai-Pan",
+   "a": "James Clavell",
+   "s": "Asian Saga",
+   "n": 2,
+   "g": "H",
+   "p": 733
   }
  ],
  "rd": {
@@ -814,8 +822,8 @@
    "m": 0,
    "k": [
     "Plagues upon the EarthKyle Harper",
-    "The Farthest ShoreUrsula K. Le Guin",
-    "Consider PhlebasIain M. Banks"
+    "Tai-PanJames Clavell",
+    "The Farthest ShoreUrsula K. Le Guin"
    ]
   },
   {
@@ -832,7 +840,7 @@
    "m": 2,
    "k": [
     "TehanuUrsula K. Le Guin",
-    "The Player of GamesIain M. Banks",
+    "Consider PhlebasIain M. Banks",
     "SPQRMary Beard"
    ]
   },
@@ -850,7 +858,7 @@
    "m": 4,
    "k": [
     "Season of StormsAndrzej Sapkowski",
-    "Use of WeaponsIain M. Banks",
+    "The Player of GamesIain M. Banks",
     "Blood Over Bright HavenM. L. Wang"
    ]
   },
@@ -867,7 +875,7 @@
    "y": 2032,
    "m": 6,
    "k": [
-    "The State of the ArtIain M. Banks",
+    "Use of WeaponsIain M. Banks",
     "Crossroads of RavensAndrzej Sapkowski",
     "BabelR. F. Kuang"
    ]
@@ -885,9 +893,9 @@
    "y": 2032,
    "m": 8,
    "k": [
-    "ExcessionIain M. Banks",
+    "The State of the ArtIain M. Banks",
     "The Fifth SeasonN. K. Jemisin",
-    "The Daughters' WarChristopher Buehlman"
+    "The Shadow of What Was LostJames Islington"
    ]
   },
   {
@@ -895,8 +903,8 @@
    "m": 9,
    "k": [
     "Demon in WhiteChristopher Ruocchio",
-    "The Shadow of What Was LostJames Islington",
-    "The Blacktongue ThiefChristopher Buehlman"
+    "The Will of the ManyJames Islington",
+    "The Daughters' WarChristopher Buehlman"
    ]
   },
   {
@@ -904,25 +912,25 @@
    "m": 10,
    "k": [
     "The Obelisk GateN. K. Jemisin",
-    "InversionsIain M. Banks",
-    "The Will of the ManyJames Islington"
+    "ExcessionIain M. Banks",
+    "An Echo of Things to ComeJames Islington"
    ]
   },
   {
    "y": 2032,
    "m": 11,
    "k": [
-    "The Thrice-Bound FoolChristopher Buehlman",
+    "The Strength of the FewJames Islington",
     "Kingdoms of DeathChristopher Ruocchio",
-    "An Echo of Things to ComeJames Islington"
+    "The Blacktongue ThiefChristopher Buehlman"
    ]
   },
   {
    "y": 2033,
    "m": 0,
    "k": [
-    "Look to WindwardIain M. Banks",
-    "The Strength of the FewJames Islington",
+    "The Light of All That FallsJames Islington",
+    "InversionsIain M. Banks",
     "The Stone SkyN. K. Jemisin"
    ]
   },
@@ -930,7 +938,7 @@
    "y": 2033,
    "m": 1,
    "k": [
-    "The Light of All That FallsJames Islington",
+    "The Thrice-Bound FoolChristopher Buehlman",
     "Ashes of ManChristopher Ruocchio",
     "Because I Killed HimEdith Birde"
    ]
@@ -939,7 +947,7 @@
    "y": 2033,
    "m": 2,
    "k": [
-    "MatterIain M. Banks",
+    "Look to WindwardIain M. Banks",
     "MaliceJohn Gwynne",
     "The Name of the WindPatrick Rothfuss"
    ]
@@ -958,7 +966,7 @@
    "m": 4,
    "k": [
     "The Wise Man's FearPatrick Rothfuss",
-    "Surface DetailIain M. Banks",
+    "MatterIain M. Banks",
     "RuinJohn Gwynne"
    ]
   },
@@ -968,15 +976,16 @@
    "k": [
     "Shadows Upon TimeChristopher Ruocchio",
     "WrathJohn Gwynne",
-    "The Hydrogen SonataIain M. Banks"
+    "The Slow Regard of Silent ThingsPatrick Rothfuss"
    ]
   },
   {
    "y": 2033,
    "m": 6,
    "k": [
-    "The Slow Regard of Silent ThingsPatrick Rothfuss",
-    "A Time of DreadJohn Gwynne"
+    "Surface DetailIain M. Banks",
+    "A Time of DreadJohn Gwynne",
+    "The Narrow Road Between DesiresPatrick Rothfuss"
    ]
   },
   {
@@ -984,7 +993,8 @@
    "m": 7,
    "k": [
     "A Time of BloodJohn Gwynne",
-    "The Narrow Road Between DesiresPatrick Rothfuss"
+    "The Hydrogen SonataIain M. Banks",
+    "The Lightning TreePatrick Rothfuss"
    ]
   },
   {
@@ -992,14 +1002,13 @@
    "m": 8,
    "k": [
     "A Time of CourageJohn Gwynne",
-    "The Lightning TreePatrick Rothfuss"
+    "How Old Holly Came to BePatrick Rothfuss"
    ]
   },
   {
    "y": 2033,
    "m": 9,
    "k": [
-    "How Old Holly Came to BePatrick Rothfuss",
     "The Shadow of the GodsJohn Gwynne"
    ]
   },
