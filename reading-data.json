@@ -295,6 +295,30 @@
    "n": 0,
    "g": "N",
    "p": 165
+  },
+  {
+   "t": "A Time of Dread",
+   "a": "John Gwynne",
+   "s": "Of Blood and Bone",
+   "n": 1,
+   "g": "F",
+   "p": 463
+  },
+  {
+   "t": "A Time of Blood",
+   "a": "John Gwynne",
+   "s": "Of Blood and Bone",
+   "n": 2,
+   "g": "F",
+   "p": 496
+  },
+  {
+   "t": "A Time of Courage",
+   "a": "John Gwynne",
+   "s": "Of Blood and Bone",
+   "n": 3,
+   "g": "F",
+   "p": 648
   }
  ],
  "rd": {
@@ -1042,14 +1066,14 @@
    "m": 8,
    "k": [
     "The Wise Man's FearPatrick Rothfuss",
-    "A Time of BloodJohn Gwynne"
+    "A Time of DreadJohn Gwynne"
    ]
   },
   {
    "y": 2033,
    "m": 9,
    "k": [
-    "A Time of CourageJohn Gwynne",
+    "A Time of BloodJohn Gwynne",
     "The Slow Regard of Silent ThingsPatrick Rothfuss"
    ]
   },
@@ -1057,7 +1081,7 @@
    "y": 2033,
    "m": 10,
    "k": [
-    "The Shadow of the GodsJohn Gwynne",
+    "A Time of BloodJohn Gwynne",
     "The Narrow Road Between DesiresPatrick Rothfuss"
    ]
   },
@@ -1065,7 +1089,7 @@
    "y": 2033,
    "m": 11,
    "k": [
-    "The Hunger of the GodsJohn Gwynne",
+    "A Time of CourageJohn Gwynne",
     "The Lightning TreePatrick Rothfuss"
    ]
   },
@@ -1073,8 +1097,29 @@
    "y": 2034,
    "m": 0,
    "k": [
-    "The Fury of the GodsJohn Gwynne",
+    "A Time of CourageJohn Gwynne",
     "How Old Holly Came to BePatrick Rothfuss"
+   ]
+  },
+  {
+   "y": 2034,
+   "m": 1,
+   "k": [
+    "The Shadow of the GodsJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2034,
+   "m": 2,
+   "k": [
+    "The Hunger of the GodsJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2034,
+   "m": 3,
+   "k": [
+    "The Fury of the GodsJohn Gwynne"
    ]
   }
  ]
