@@ -1056,7 +1056,6 @@
    "y": 2033,
    "m": 7,
    "k": [
-    "A Time of DreadJohn Gwynne",
     "The Hydrogen SonataIain M. Banks",
     "The Light of All That FallsJames Islington"
    ]
@@ -1073,7 +1072,6 @@
    "y": 2033,
    "m": 9,
    "k": [
-    "A Time of BloodJohn Gwynne",
     "The Slow Regard of Silent ThingsPatrick Rothfuss"
    ]
   },
@@ -1089,7 +1087,6 @@
    "y": 2033,
    "m": 11,
    "k": [
-    "A Time of CourageJohn Gwynne",
     "The Lightning TreePatrick Rothfuss"
    ]
   },
@@ -1103,21 +1100,63 @@
   },
   {
    "y": 2034,
-   "m": 1,
+   "m": 4,
+   "k": [
+    "A Time of DreadJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2034,
+   "m": 5,
+   "k": [
+    "A Time of DreadJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2034,
+   "m": 6,
+   "k": [
+    "A Time of BloodJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2034,
+   "m": 7,
+   "k": [
+    "A Time of BloodJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2034,
+   "m": 8,
+   "k": [
+    "A Time of CourageJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2034,
+   "m": 9,
+   "k": [
+    "A Time of CourageJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2034,
+   "m": 10,
    "k": [
     "The Shadow of the GodsJohn Gwynne"
    ]
   },
   {
    "y": 2034,
-   "m": 2,
+   "m": 11,
    "k": [
     "The Hunger of the GodsJohn Gwynne"
    ]
   },
   {
-   "y": 2034,
-   "m": 3,
+   "y": 2035,
+   "m": 0,
    "k": [
     "The Fury of the GodsJohn Gwynne"
    ]
