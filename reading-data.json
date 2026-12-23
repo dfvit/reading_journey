@@ -297,14 +297,6 @@
    "p": 165
   },
   {
-   "t": "A Time of Dread",
-   "a": "John Gwynne",
-   "s": "Of Blood and Bone",
-   "n": 1,
-   "g": "F",
-   "p": 463
-  },
-  {
    "t": "A Time of Courage",
    "a": "John Gwynne",
    "s": "Of Blood and Bone",
@@ -1156,8 +1148,8 @@
    "m": 10,
    "k": [
     "Empire of the DawnJay Kristoff",
-    "RuinJohn Gwynne",
-    "The Wise Man's FearPatrick Rothfuss"
+    "The Wise Man's FearPatrick Rothfuss",
+    "RuinJohn Gwynne"
    ]
   },
   {
@@ -1179,8 +1171,8 @@
    "y": 2034,
    "m": 1,
    "k": [
-    "A Time of DreadJohn Gwynne",
-    "The Lightning TreePatrick Rothfuss"
+    "The Lightning TreePatrick Rothfuss",
+    "A Time of DreadJohn Gwynne"
    ]
   },
   {
@@ -1194,33 +1186,26 @@
    "y": 2034,
    "m": 3,
    "k": [
-    "A Time of BloodJohn Gwynne"
+    "A Time of DreadJohn Gwynne"
    ]
   },
   {
    "y": 2034,
    "m": 5,
    "k": [
-    "A Time of CourageJohn Gwynne"
+    "A Time of DreadJohn Gwynne"
    ]
   },
   {
    "y": 2034,
    "m": 9,
    "k": [
-    "A Time of DreadJohn Gwynne"
+    "A Time of BloodJohn Gwynne"
    ]
   },
   {
    "y": 2034,
    "m": 10,
-   "k": [
-    "A Time of DreadJohn Gwynne"
-   ]
-  },
-  {
-   "y": 2034,
-   "m": 11,
    "k": [
     "A Time of BloodJohn Gwynne"
    ]
@@ -1241,21 +1226,35 @@
   },
   {
    "y": 2035,
-   "m": 2,
+   "m": 5,
+   "k": [
+    "A Time of CourageJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2035,
+   "m": 6,
+   "k": [
+    "A Time of CourageJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2035,
+   "m": 7,
    "k": [
     "The Shadow of the GodsJohn Gwynne"
    ]
   },
   {
    "y": 2035,
-   "m": 3,
+   "m": 8,
    "k": [
     "The Hunger of the GodsJohn Gwynne"
    ]
   },
   {
    "y": 2035,
-   "m": 4,
+   "m": 9,
    "k": [
     "The Fury of the GodsJohn Gwynne"
    ]
