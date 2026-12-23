@@ -1163,8 +1163,8 @@
    "m": 9,
    "k": [
     "The Hydrogen SonataIain M. Banks",
-    "MaliceJohn Gwynne",
-    "Cello’s GateMaurice Africh"
+    "Cello’s GateMaurice Africh",
+    "MaliceJohn Gwynne"
    ]
   },
   {
@@ -1195,50 +1195,52 @@
    "y": 2034,
    "m": 1,
    "k": [
-    "The Narrow Road Between DesiresPatrick Rothfuss"
+    "The Narrow Road Between DesiresPatrick Rothfuss",
+    "A Time of DreadJohn Gwynne"
    ]
   },
   {
    "y": 2034,
    "m": 2,
    "k": [
-    "A Time of DreadJohn Gwynne",
-    "The Lightning TreePatrick Rothfuss"
+    "The Lightning TreePatrick Rothfuss",
+    "A Time of DreadJohn Gwynne"
    ]
   },
   {
    "y": 2034,
    "m": 3,
    "k": [
-    "How Old Holly Came to BePatrick Rothfuss"
+    "How Old Holly Came to BePatrick Rothfuss",
+    "A Time of BloodJohn Gwynne"
    ]
   },
   {
    "y": 2034,
    "m": 4,
    "k": [
-    "A Time of BloodJohn Gwynne"
+    "A Time of DreadJohn Gwynne"
    ]
   },
   {
    "y": 2034,
    "m": 6,
    "k": [
-    "A Time of CourageJohn Gwynne"
+    "A Time of DreadJohn Gwynne"
    ]
   },
   {
    "y": 2034,
    "m": 10,
    "k": [
-    "A Time of DreadJohn Gwynne"
+    "A Time of BloodJohn Gwynne"
    ]
   },
   {
    "y": 2034,
    "m": 11,
    "k": [
-    "A Time of DreadJohn Gwynne"
+    "A Time of BloodJohn Gwynne"
    ]
   },
   {
@@ -1250,13 +1252,6 @@
   },
   {
    "y": 2035,
-   "m": 1,
-   "k": [
-    "A Time of BloodJohn Gwynne"
-   ]
-  },
-  {
-   "y": 2035,
    "m": 2,
    "k": [
     "A Time of CourageJohn Gwynne"
@@ -1271,21 +1266,35 @@
   },
   {
    "y": 2035,
-   "m": 4,
+   "m": 7,
+   "k": [
+    "A Time of CourageJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2035,
+   "m": 8,
+   "k": [
+    "A Time of CourageJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2035,
+   "m": 9,
    "k": [
     "The Shadow of the GodsJohn Gwynne"
    ]
   },
   {
    "y": 2035,
-   "m": 5,
+   "m": 10,
    "k": [
     "The Hunger of the GodsJohn Gwynne"
    ]
   },
   {
    "y": 2035,
-   "m": 6,
+   "m": 11,
    "k": [
     "The Fury of the GodsJohn Gwynne"
    ]
