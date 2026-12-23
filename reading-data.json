@@ -1131,7 +1131,6 @@
    "y": 2033,
    "m": 10,
    "k": [
-    "A Time of DreadJohn Gwynne",
     "The Slow Regard of Silent ThingsPatrick Rothfuss"
    ]
   },
@@ -1147,7 +1146,6 @@
    "y": 2034,
    "m": 0,
    "k": [
-    "A Time of BloodJohn Gwynne",
     "The Lightning TreePatrick Rothfuss"
    ]
   },
@@ -1161,13 +1159,6 @@
   },
   {
    "y": 2034,
-   "m": 2,
-   "k": [
-    "A Time of CourageJohn Gwynne"
-   ]
-  },
-  {
-   "y": 2034,
    "m": 3,
    "k": [
     "A Time of CourageJohn Gwynne"
@@ -1175,21 +1166,63 @@
   },
   {
    "y": 2034,
-   "m": 4,
+   "m": 7,
+   "k": [
+    "A Time of DreadJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2034,
+   "m": 8,
+   "k": [
+    "A Time of DreadJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2034,
+   "m": 9,
+   "k": [
+    "A Time of BloodJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2034,
+   "m": 10,
+   "k": [
+    "A Time of BloodJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2034,
+   "m": 11,
+   "k": [
+    "A Time of CourageJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2035,
+   "m": 0,
+   "k": [
+    "A Time of CourageJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2035,
+   "m": 1,
    "k": [
     "The Shadow of the GodsJohn Gwynne"
    ]
   },
   {
-   "y": 2034,
-   "m": 5,
+   "y": 2035,
+   "m": 2,
    "k": [
     "The Hunger of the GodsJohn Gwynne"
    ]
   },
   {
-   "y": 2034,
-   "m": 6,
+   "y": 2035,
+   "m": 3,
    "k": [
     "The Fury of the GodsJohn Gwynne"
    ]
