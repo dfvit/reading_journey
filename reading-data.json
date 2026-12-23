@@ -1078,8 +1078,8 @@
    "m": 4,
    "k": [
     "The Light of All That FallsJames Islington",
-    "ValourJohn Gwynne",
-    "Look to WindwardIain M. Banks"
+    "Look to WindwardIain M. Banks",
+    "ValourJohn Gwynne"
    ]
   },
   {
@@ -1096,8 +1096,8 @@
    "m": 6,
    "k": [
     "MatterIain M. Banks",
-    "RuinJohn Gwynne",
-    "Because I Killed HimEdith Birde"
+    "Because I Killed HimEdith Birde",
+    "RuinJohn Gwynne"
    ]
   },
   {
@@ -1114,8 +1114,8 @@
    "m": 8,
    "k": [
     "Surface DetailIain M. Banks",
-    "WrathJohn Gwynne",
-    "Shadows Upon TimeChristopher Ruocchio"
+    "Shadows Upon TimeChristopher Ruocchio",
+    "WrathJohn Gwynne"
    ]
   },
   {
@@ -1131,51 +1131,53 @@
    "y": 2033,
    "m": 10,
    "k": [
-    "The Slow Regard of Silent ThingsPatrick Rothfuss"
+    "The Slow Regard of Silent ThingsPatrick Rothfuss",
+    "A Time of DreadJohn Gwynne"
    ]
   },
   {
    "y": 2033,
    "m": 11,
    "k": [
-    "A Time of DreadJohn Gwynne",
-    "The Narrow Road Between DesiresPatrick Rothfuss"
+    "The Narrow Road Between DesiresPatrick Rothfuss",
+    "A Time of DreadJohn Gwynne"
    ]
   },
   {
    "y": 2034,
    "m": 0,
    "k": [
-    "The Lightning TreePatrick Rothfuss"
+    "The Lightning TreePatrick Rothfuss",
+    "A Time of BloodJohn Gwynne"
    ]
   },
   {
    "y": 2034,
    "m": 1,
    "k": [
-    "A Time of BloodJohn Gwynne",
-    "How Old Holly Came to BePatrick Rothfuss"
+    "How Old Holly Came to BePatrick Rothfuss",
+    "A Time of DreadJohn Gwynne"
    ]
   },
   {
    "y": 2034,
    "m": 3,
    "k": [
-    "A Time of CourageJohn Gwynne"
+    "A Time of DreadJohn Gwynne"
    ]
   },
   {
    "y": 2034,
    "m": 7,
    "k": [
-    "A Time of DreadJohn Gwynne"
+    "A Time of BloodJohn Gwynne"
    ]
   },
   {
    "y": 2034,
    "m": 8,
    "k": [
-    "A Time of DreadJohn Gwynne"
+    "A Time of BloodJohn Gwynne"
    ]
   },
   {
@@ -1187,13 +1189,6 @@
   },
   {
    "y": 2034,
-   "m": 10,
-   "k": [
-    "A Time of BloodJohn Gwynne"
-   ]
-  },
-  {
-   "y": 2034,
    "m": 11,
    "k": [
     "A Time of CourageJohn Gwynne"
@@ -1208,21 +1203,35 @@
   },
   {
    "y": 2035,
-   "m": 1,
+   "m": 4,
+   "k": [
+    "A Time of CourageJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2035,
+   "m": 5,
+   "k": [
+    "A Time of CourageJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2035,
+   "m": 6,
    "k": [
     "The Shadow of the GodsJohn Gwynne"
    ]
   },
   {
    "y": 2035,
-   "m": 2,
+   "m": 7,
    "k": [
     "The Hunger of the GodsJohn Gwynne"
    ]
   },
   {
    "y": 2035,
-   "m": 3,
+   "m": 8,
    "k": [
     "The Fury of the GodsJohn Gwynne"
    ]
