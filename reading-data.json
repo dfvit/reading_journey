@@ -319,6 +319,14 @@
    "n": 3,
    "g": "F",
    "p": 648
+  },
+  {
+   "t": "Dragonfly",
+   "a": "Bryan Burrough",
+   "s": "",
+   "n": 0,
+   "g": "N",
+   "p": 418
   }
  ],
  "rd": {
@@ -563,7 +571,7 @@
    "k": [
     "The Fires of DecemberBrandon Sanderson",
     "The TollNeal Shusterman",
-    "AssyriaEckart Frahm"
+    "DragonflyBryan Burrough"
    ]
   },
   {
@@ -598,7 +606,7 @@
    "m": 4,
    "k": [
     "Dragon KeeperRobin Hobb",
-    "Wild SwansJung Chang",
+    "AssyriaEckart Frahm",
     "The Evening and the MorningKen Follett"
    ]
   },
@@ -617,7 +625,7 @@
    "k": [
     "HyperionDan Simmons",
     "Before the Coffee Gets ColdToshikazu Kawaguchi",
-    "The Pillars of the EarthKen Follett"
+    "Wild SwansJung Chang"
    ]
   },
   {
@@ -625,25 +633,25 @@
    "m": 7,
    "k": [
     "Dragon HavenRobin Hobb",
-    "The Dungeon Anarchist's CookbookMatt Dinniman",
-    "The Looming TowerLawrence Wright"
+    "The Pillars of the EarthKen Follett",
+    "The Dungeon Anarchist's CookbookMatt Dinniman"
    ]
   },
   {
    "y": 2029,
    "m": 8,
    "k": [
-    "Say NothingPatrick Radden Keefe",
-    "World Without EndKen Follett",
-    "A Moveable FeastErnest Hemingway"
+    "The Looming TowerLawrence Wright",
+    "The IliadHomer",
+    "The Fall of HyperionDan Simmons"
    ]
   },
   {
    "y": 2029,
    "m": 9,
    "k": [
-    "The Fall of HyperionDan Simmons",
     "The RoadCormac McCarthy",
+    "The Gate of the Feral GodsMatt Dinniman",
     "City of DragonsRobin Hobb"
    ]
   },
@@ -651,8 +659,8 @@
    "y": 2029,
    "m": 10,
    "k": [
-    "The Gate of the Feral GodsMatt Dinniman",
-    "A Column of FireKen Follett",
+    "World Without EndKen Follett",
+    "BabelR. F. Kuang",
     "Murder on the Orient ExpressAgatha Christie"
    ]
   },
@@ -661,26 +669,26 @@
    "m": 11,
    "k": [
     "Blood of DragonsRobin Hobb",
-    "Lonesome DoveLarry McMurtry",
-    "Man’s Search for MeaningViktor E. Frankl"
+    "EndymionDan Simmons",
+    "Say NothingPatrick Radden Keefe"
    ]
   },
   {
    "y": 2030,
    "m": 0,
    "k": [
-    "EndymionDan Simmons",
+    "The Butcher's MasqueradeMatt Dinniman",
     "The MosquitoTimothy C. Winegard",
-    "The IliadHomer"
+    "MeditationsMarcus Aurelius"
    ]
   },
   {
    "y": 2030,
    "m": 1,
    "k": [
-    "The Armor of LightKen Follett",
+    "A Column of FireKen Follett",
     "Fool's AssassinRobin Hobb",
-    "The Butcher's MasqueradeMatt Dinniman"
+    "A Moveable FeastErnest Hemingway"
    ]
   },
   {
@@ -688,7 +696,7 @@
    "m": 2,
    "k": [
     "The Rise of EndymionDan Simmons",
-    "The Wolves of WarJohn Gwynne",
+    "Blood Over Bright HavenM. L. Wang",
     "The Smart NeanderthalClive Finlayson"
    ]
   },
@@ -705,9 +713,9 @@
    "y": 2030,
    "m": 4,
    "k": [
+    "The Armor of LightKen Follett",
     "Fool's QuestRobin Hobb",
-    "Nuclear WarAnnie Jacobsen",
-    "Service ModelAdrian Tchaikovsky"
+    "Man’s Search for MeaningViktor E. Frankl"
    ]
   },
   {
@@ -716,7 +724,7 @@
    "k": [
     "This Inevitable RuinMatt Dinniman",
     "The Girl in the TowerKatherine Arden",
-    "The Rise and Fall of the DinosaursSteve Brusatte"
+    "Nuclear WarAnnie Jacobsen"
    ]
   },
   {
@@ -733,7 +741,8 @@
    "m": 7,
    "k": [
     "The Winter of the WitchKatherine Arden",
-    "A Parade of HorriblesMatt Dinniman"
+    "A Parade of HorriblesMatt Dinniman",
+    "The Rise and Fall of the DinosaursSteve Brusatte"
    ]
   },
   {
@@ -741,7 +750,7 @@
    "m": 8,
    "k": [
     "Mafia RepublicJohn Dickie",
-    "MeditationsMarcus Aurelius",
+    "The Divine ComedyDante Alighieri",
     "Iron GoldPierce Brown"
    ]
   },
@@ -768,8 +777,8 @@
    "m": 11,
    "k": [
     "Before They Are HangedJoe Abercrombie",
-    "A Short History of Nearly EverythingBill Bryson",
-    "The Divine ComedyDante Alighieri"
+    "Lonesome DoveLarry McMurtry",
+    "The Sixth ExtinctionElizabeth Kolbert"
    ]
   },
   {
@@ -777,7 +786,7 @@
    "m": 0,
    "k": [
     "The Dark ForestLiu Cixin",
-    "The Sixth ExtinctionElizabeth Kolbert",
+    "A Short History of Nearly EverythingBill Bryson",
     "East of EdenJohn Steinbeck"
    ]
   },
@@ -895,7 +904,7 @@
    "k": [
     "The Lady of the LakeAndrzej Sapkowski",
     "A Little HatredJoe Abercrombie",
-    "The Other ValleyScott Alexander Howard"
+    "Service ModelAdrian Tchaikovsky"
    ]
   },
   {
@@ -904,7 +913,7 @@
    "k": [
     "TehanuUrsula K. Le Guin",
     "Gai-JinJames Clavell",
-    "Carthage: A New HistoryEve MacDonald"
+    "The Other ValleyScott Alexander Howard"
    ]
   },
   {
@@ -913,7 +922,7 @@
    "k": [
     "Plagues upon the EarthKyle Harper",
     "The Trouble with PeaceJoe Abercrombie",
-    "The Story of BirdsSteve Brusatte"
+    "Carthage: A New HistoryEve MacDonald"
    ]
   },
   {
@@ -930,7 +939,7 @@
    "m": 5,
    "k": [
     "Tales From EarthseaUrsula K. Le Guin",
-    "Biological WarAnnie Jacobsen",
+    "The Story of BirdsSteve Brusatte",
     "Empire of SilenceChristopher Ruocchio"
    ]
   },
@@ -939,8 +948,8 @@
    "m": 6,
    "k": [
     "The Wisdom of CrowdsJoe Abercrombie",
-    "Crossroads of RavensAndrzej Sapkowski",
-    "Consider PhlebasIain M. Banks"
+    "Biological WarAnnie Jacobsen",
+    "Crossroads of RavensAndrzej Sapkowski"
    ]
   },
   {
@@ -957,8 +966,8 @@
    "m": 8,
    "k": [
     "The Great Change (and Other Lies)Joe Abercrombie",
-    "The Player of GamesIain M. Banks",
-    "Blood Over Bright HavenM. L. Wang"
+    "Consider PhlebasIain M. Banks",
+    "The Shadow of What Was LostJames Islington"
    ]
   },
   {
@@ -966,53 +975,53 @@
    "m": 9,
    "k": [
     "Demon in WhiteChristopher Ruocchio",
-    "The Fifth SeasonN. K. Jemisin",
-    "The Daughters' WarChristopher Buehlman"
+    "WhirlwindJames Clavell",
+    "The Wolves of WarJohn Gwynne"
    ]
   },
   {
    "y": 2032,
    "m": 10,
    "k": [
-    "WhirlwindJames Clavell",
-    "BabelR. F. Kuang",
-    "Use of WeaponsIain M. Banks"
+    "An Echo of Things to ComeJames Islington",
+    "The Player of GamesIain M. Banks",
+    "The Fifth SeasonN. K. Jemisin"
    ]
   },
   {
    "y": 2032,
    "m": 11,
    "k": [
-    "The Obelisk GateN. K. Jemisin",
     "Kingdoms of DeathChristopher Ruocchio",
-    "The Blacktongue ThiefChristopher Buehlman"
+    "The Will of the ManyJames Islington",
+    "The Daughters' WarChristopher Buehlman"
    ]
   },
   {
    "y": 2033,
    "m": 0,
    "k": [
-    "The State of the ArtIain M. Banks",
-    "The Shadow of What Was LostJames Islington",
-    "MaliceJohn Gwynne"
+    "The Obelisk GateN. K. Jemisin",
+    "Use of WeaponsIain M. Banks",
+    "The Light of All That FallsJames Islington"
    ]
   },
   {
    "y": 2033,
    "m": 1,
    "k": [
-    "The Thrice-Bound FoolChristopher Buehlman",
+    "The Strength of the FewJames Islington",
     "Ashes of ManChristopher Ruocchio",
-    "The Stone SkyN. K. Jemisin"
+    "The Blacktongue ThiefChristopher Buehlman"
    ]
   },
   {
    "y": 2033,
    "m": 2,
    "k": [
-    "ValourJohn Gwynne",
-    "ExcessionIain M. Banks",
-    "An Echo of Things to ComeJames Islington"
+    "The Stone SkyN. K. Jemisin",
+    "The State of the ArtIain M. Banks",
+    "The Name of the WindPatrick Rothfuss"
    ]
   },
   {
@@ -1020,17 +1029,17 @@
    "m": 3,
    "k": [
     "Disquiet GodsChristopher Ruocchio",
-    "The Will of the ManyJames Islington",
-    "InversionsIain M. Banks"
+    "The Thrice-Bound FoolChristopher Buehlman",
+    "ExcessionIain M. Banks"
    ]
   },
   {
    "y": 2033,
    "m": 4,
    "k": [
-    "The Light of All That FallsJames Islington",
-    "RuinJohn Gwynne",
-    "Look to WindwardIain M. Banks"
+    "The Wise Man's FearPatrick Rothfuss",
+    "Cello’s GateMaurice Africh",
+    "Because I Killed HimEdith Birde"
    ]
   },
   {
@@ -1038,125 +1047,98 @@
    "m": 5,
    "k": [
     "Shadows Upon TimeChristopher Ruocchio",
-    "The Strength of the FewJames Islington",
-    "Cello’s GateMaurice Africh"
+    "MaliceJohn Gwynne",
+    "InversionsIain M. Banks"
    ]
   },
   {
    "y": 2033,
    "m": 6,
    "k": [
-    "MatterIain M. Banks",
-    "WrathJohn Gwynne",
-    "Because I Killed HimEdith Birde"
+    "The Slow Regard of Silent ThingsPatrick Rothfuss",
+    "Look to WindwardIain M. Banks",
+    "ValourJohn Gwynne"
    ]
   },
   {
    "y": 2033,
    "m": 7,
    "k": [
-    "The Name of the WindPatrick Rothfuss",
-    "Surface DetailIain M. Banks"
+    "The Narrow Road Between DesiresPatrick Rothfuss",
+    "MatterIain M. Banks",
+    "RuinJohn Gwynne"
    ]
   },
   {
    "y": 2033,
    "m": 8,
    "k": [
-    "The Hydrogen SonataIain M. Banks",
-    "A Time of DreadJohn Gwynne",
-    "The Wise Man's FearPatrick Rothfuss"
+    "Surface DetailIain M. Banks",
+    "WrathJohn Gwynne",
+    "The Lightning TreePatrick Rothfuss"
    ]
   },
   {
    "y": 2033,
    "m": 9,
    "k": [
-    "The Slow Regard of Silent ThingsPatrick Rothfuss"
+    "The Hydrogen SonataIain M. Banks",
+    "How Old Holly Came to BePatrick Rothfuss",
+    "A Time of DreadJohn Gwynne"
    ]
   },
   {
    "y": 2033,
    "m": 10,
    "k": [
-    "A Time of BloodJohn Gwynne",
-    "The Narrow Road Between DesiresPatrick Rothfuss"
+    "A Time of DreadJohn Gwynne"
    ]
   },
   {
    "y": 2033,
    "m": 11,
    "k": [
-    "The Lightning TreePatrick Rothfuss"
+    "A Time of BloodJohn Gwynne"
    ]
   },
   {
    "y": 2034,
    "m": 0,
    "k": [
-    "A Time of CourageJohn Gwynne",
-    "How Old Holly Came to BePatrick Rothfuss"
-   ]
-  },
-  {
-   "y": 2034,
-   "m": 4,
-   "k": [
-    "A Time of DreadJohn Gwynne"
-   ]
-  },
-  {
-   "y": 2034,
-   "m": 5,
-   "k": [
-    "A Time of DreadJohn Gwynne"
-   ]
-  },
-  {
-   "y": 2034,
-   "m": 6,
-   "k": [
     "A Time of BloodJohn Gwynne"
    ]
   },
   {
    "y": 2034,
-   "m": 7,
-   "k": [
-    "A Time of BloodJohn Gwynne"
-   ]
-  },
-  {
-   "y": 2034,
-   "m": 8,
+   "m": 1,
    "k": [
     "A Time of CourageJohn Gwynne"
    ]
   },
   {
    "y": 2034,
-   "m": 9,
+   "m": 2,
    "k": [
     "A Time of CourageJohn Gwynne"
    ]
   },
   {
    "y": 2034,
-   "m": 10,
+   "m": 3,
    "k": [
     "The Shadow of the GodsJohn Gwynne"
    ]
   },
   {
    "y": 2034,
-   "m": 11,
+   "m": 4,
    "k": [
     "The Hunger of the GodsJohn Gwynne"
    ]
   },
   {
-   "y": 2035,
-   "m": 0,
+   "y": 2034,
+   "m": 5,
    "k": [
     "The Fury of the GodsJohn Gwynne"
    ]
