@@ -1180,8 +1180,7 @@
    "y": 2034,
    "m": 0,
    "k": [
-    "The Narrow Road Between DesiresPatrick Rothfuss",
-    "A Time of DreadJohn Gwynne"
+    "The Narrow Road Between DesiresPatrick Rothfuss"
    ]
   },
   {
@@ -1197,19 +1196,12 @@
    "m": 2,
    "k": [
     "How Old Holly Came to BePatrick Rothfuss",
-    "A Time of BloodJohn Gwynne"
-   ]
-  },
-  {
-   "y": 2034,
-   "m": 3,
-   "k": [
     "A Time of DreadJohn Gwynne"
    ]
   },
   {
    "y": 2034,
-   "m": 5,
+   "m": 3,
    "k": [
     "A Time of DreadJohn Gwynne"
    ]
@@ -1237,13 +1229,6 @@
   },
   {
    "y": 2035,
-   "m": 1,
-   "k": [
-    "A Time of CourageJohn Gwynne"
-   ]
-  },
-  {
-   "y": 2035,
    "m": 2,
    "k": [
     "A Time of CourageJohn Gwynne"
@@ -1265,21 +1250,63 @@
   },
   {
    "y": 2035,
-   "m": 8,
+   "m": 11,
+   "k": [
+    "A Time of DreadJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2036,
+   "m": 0,
+   "k": [
+    "A Time of DreadJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2036,
+   "m": 1,
+   "k": [
+    "A Time of BloodJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2036,
+   "m": 2,
+   "k": [
+    "A Time of BloodJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2036,
+   "m": 3,
+   "k": [
+    "A Time of CourageJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2036,
+   "m": 4,
+   "k": [
+    "A Time of CourageJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2036,
+   "m": 5,
    "k": [
     "The Shadow of the GodsJohn Gwynne"
    ]
   },
   {
-   "y": 2035,
-   "m": 9,
+   "y": 2036,
+   "m": 6,
    "k": [
     "The Hunger of the GodsJohn Gwynne"
    ]
   },
   {
-   "y": 2035,
-   "m": 10,
+   "y": 2036,
+   "m": 7,
    "k": [
     "The Fury of the GodsJohn Gwynne"
    ]
