@@ -1054,8 +1054,8 @@
    "m": 4,
    "k": [
     "The Light of All That FallsJames Islington",
-    "MaliceJohn Gwynne",
-    "Because I Killed HimEdith Birde"
+    "Because I Killed HimEdith Birde",
+    "MaliceJohn Gwynne"
    ]
   },
   {
@@ -1071,9 +1071,9 @@
    "y": 2033,
    "m": 6,
    "k": [
-    "ValourJohn Gwynne",
     "InversionsIain M. Banks",
-    "The Wise Man's FearPatrick Rothfuss"
+    "The Wise Man's FearPatrick Rothfuss",
+    "ValourJohn Gwynne"
    ]
   },
   {
@@ -1099,7 +1099,8 @@
    "m": 9,
    "k": [
     "Surface DetailIain M. Banks",
-    "The Lightning TreePatrick Rothfuss"
+    "The Lightning TreePatrick Rothfuss",
+    "A Time of DreadJohn Gwynne"
    ]
   },
   {
@@ -1115,19 +1116,12 @@
    "y": 2034,
    "m": 0,
    "k": [
-    "A Time of BloodJohn Gwynne"
+    "A Time of DreadJohn Gwynne"
    ]
   },
   {
    "y": 2034,
    "m": 2,
-   "k": [
-    "A Time of CourageJohn Gwynne"
-   ]
-  },
-  {
-   "y": 2034,
-   "m": 6,
    "k": [
     "A Time of DreadJohn Gwynne"
    ]
@@ -1136,19 +1130,12 @@
    "y": 2034,
    "m": 7,
    "k": [
-    "A Time of DreadJohn Gwynne"
-   ]
-  },
-  {
-   "y": 2034,
-   "m": 8,
-   "k": [
     "A Time of BloodJohn Gwynne"
    ]
   },
   {
    "y": 2034,
-   "m": 9,
+   "m": 8,
    "k": [
     "A Time of BloodJohn Gwynne"
    ]
@@ -1169,21 +1156,49 @@
   },
   {
    "y": 2035,
-   "m": 0,
+   "m": 3,
+   "k": [
+    "A Time of BloodJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2035,
+   "m": 4,
+   "k": [
+    "A Time of BloodJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2035,
+   "m": 5,
+   "k": [
+    "A Time of CourageJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2035,
+   "m": 6,
+   "k": [
+    "A Time of CourageJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2035,
+   "m": 7,
    "k": [
     "The Shadow of the GodsJohn Gwynne"
    ]
   },
   {
    "y": 2035,
-   "m": 1,
+   "m": 8,
    "k": [
     "The Hunger of the GodsJohn Gwynne"
    ]
   },
   {
    "y": 2035,
-   "m": 2,
+   "m": 9,
    "k": [
     "The Fury of the GodsJohn Gwynne"
    ]
