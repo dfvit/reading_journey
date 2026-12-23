@@ -351,6 +351,14 @@
    "n": 0,
    "g": "N",
    "p": 448
+  },
+  {
+   "t": "Bringing Columbia Home",
+   "a": "Michael D. Leinbach, Jonathan H. Ward",
+   "s": "",
+   "n": 0,
+   "g": "N",
+   "p": 356
   }
  ],
  "rd": {
@@ -989,7 +997,7 @@
    "y": 2032,
    "m": 8,
    "k": [
-    "Into Thin AirJon Krakauer",
+    "Bringing Columbia HomeMichael D. Leinbach, Jonathan H. Ward",
     "The Great Change (and Other Lies)Joe Abercrombie",
     "Empire of SilenceChristopher Ruocchio"
    ]
@@ -1009,7 +1017,7 @@
    "k": [
     "WhirlwindJames Clavell",
     "The Fifth SeasonN. K. Jemisin",
-    "Carthage: A New HistoryEve MacDonald"
+    "Into Thin AirJon Krakauer"
    ]
   },
   {
@@ -1018,7 +1026,7 @@
    "k": [
     "Howling DarkChristopher Ruocchio",
     "The Shadow of What Was LostJames Islington",
-    "Biological WarAnnie Jacobsen"
+    "Carthage: A New HistoryEve MacDonald"
    ]
   },
   {
@@ -1026,8 +1034,8 @@
    "m": 0,
    "k": [
     "ExcessionIain M. Banks",
-    "The Obelisk GateN. K. Jemisin",
-    "The Daughters' WarChristopher Buehlman"
+    "Biological WarAnnie Jacobsen",
+    "The Obelisk GateN. K. Jemisin"
    ]
   },
   {
@@ -1036,7 +1044,7 @@
    "k": [
     "An Echo of Things to ComeJames Islington",
     "Demon in WhiteChristopher Ruocchio",
-    "Because I Killed HimEdith Birde"
+    "The Daughters' WarChristopher Buehlman"
    ]
   },
   {
@@ -1045,7 +1053,7 @@
    "k": [
     "The Stone SkyN. K. Jemisin",
     "InversionsIain M. Banks",
-    "The Blacktongue ThiefChristopher Buehlman"
+    "The Will of the ManyJames Islington"
    ]
   },
   {
@@ -1053,7 +1061,7 @@
    "m": 3,
    "k": [
     "Kingdoms of DeathChristopher Ruocchio",
-    "The Light of All That FallsJames Islington",
+    "The Blacktongue ThiefChristopher Buehlman",
     "Look to WindwardIain M. Banks"
    ]
   },
@@ -1061,9 +1069,9 @@
    "y": 2033,
    "m": 4,
    "k": [
-    "The Thrice-Bound FoolChristopher Buehlman",
-    "Cello’s GateMaurice Africh",
-    "MaliceJohn Gwynne"
+    "The Light of All That FallsJames Islington",
+    "The Strength of the FewJames Islington",
+    "Cello’s GateMaurice Africh"
    ]
   },
   {
@@ -1071,7 +1079,7 @@
    "m": 5,
    "k": [
     "Ashes of ManChristopher Ruocchio",
-    "The Will of the ManyJames Islington",
+    "The Thrice-Bound FoolChristopher Buehlman",
     "MatterIain M. Banks"
    ]
   },
@@ -1079,18 +1087,18 @@
    "y": 2033,
    "m": 6,
    "k": [
+    "MaliceJohn Gwynne",
     "Disquiet GodsChristopher Ruocchio",
-    "Surface DetailIain M. Banks",
-    "ValourJohn Gwynne"
+    "Because I Killed HimEdith Birde"
    ]
   },
   {
    "y": 2033,
    "m": 7,
    "k": [
-    "The Strength of the FewJames Islington",
-    "The Hydrogen SonataIain M. Banks",
-    "The Name of the WindPatrick Rothfuss"
+    "Surface DetailIain M. Banks",
+    "The Name of the WindPatrick Rothfuss",
+    "ValourJohn Gwynne"
    ]
   },
   {
@@ -1098,15 +1106,15 @@
    "m": 8,
    "k": [
     "Shadows Upon TimeChristopher Ruocchio",
-    "The Wise Man's FearPatrick Rothfuss",
-    "RuinJohn Gwynne"
+    "RuinJohn Gwynne",
+    "The Hydrogen SonataIain M. Banks"
    ]
   },
   {
    "y": 2033,
    "m": 9,
    "k": [
-    "The Slow Regard of Silent ThingsPatrick Rothfuss",
+    "The Wise Man's FearPatrick Rothfuss",
     "WrathJohn Gwynne"
    ]
   },
@@ -1114,175 +1122,65 @@
    "y": 2033,
    "m": 10,
    "k": [
-    "The Narrow Road Between DesiresPatrick Rothfuss"
+    "A Time of DreadJohn Gwynne",
+    "The Slow Regard of Silent ThingsPatrick Rothfuss"
    ]
   },
   {
    "y": 2033,
    "m": 11,
    "k": [
-    "The Lightning TreePatrick Rothfuss",
-    "A Time of DreadJohn Gwynne"
+    "A Time of DreadJohn Gwynne",
+    "The Narrow Road Between DesiresPatrick Rothfuss"
    ]
   },
   {
    "y": 2034,
    "m": 0,
    "k": [
-    "How Old Holly Came to BePatrick Rothfuss",
-    "A Time of DreadJohn Gwynne"
+    "A Time of BloodJohn Gwynne",
+    "The Lightning TreePatrick Rothfuss"
    ]
   },
   {
    "y": 2034,
    "m": 1,
    "k": [
-    "A Time of DreadJohn Gwynne"
+    "A Time of BloodJohn Gwynne",
+    "How Old Holly Came to BePatrick Rothfuss"
    ]
   },
   {
    "y": 2034,
-   "m": 7,
-   "k": [
-    "A Time of DreadJohn Gwynne"
-   ]
-  },
-  {
-   "y": 2034,
-   "m": 8,
-   "k": [
-    "A Time of DreadJohn Gwynne"
-   ]
-  },
-  {
-   "y": 2035,
-   "m": 4,
-   "k": [
-    "A Time of BloodJohn Gwynne"
-   ]
-  },
-  {
-   "y": 2035,
-   "m": 5,
-   "k": [
-    "A Time of BloodJohn Gwynne"
-   ]
-  },
-  {
-   "y": 2035,
-   "m": 9,
-   "k": [
-    "A Time of BloodJohn Gwynne"
-   ]
-  },
-  {
-   "y": 2035,
-   "m": 11,
-   "k": [
-    "A Time of BloodJohn Gwynne"
-   ]
-  },
-  {
-   "y": 2036,
-   "m": 0,
-   "k": [
-    "A Time of BloodJohn Gwynne"
-   ]
-  },
-  {
-   "y": 2036,
    "m": 2,
    "k": [
     "A Time of CourageJohn Gwynne"
    ]
   },
   {
-   "y": 2036,
-   "m": 6,
-   "k": [
-    "A Time of CourageJohn Gwynne"
-   ]
-  },
-  {
-   "y": 2036,
-   "m": 7,
-   "k": [
-    "A Time of CourageJohn Gwynne"
-   ]
-  },
-  {
-   "y": 2036,
-   "m": 8,
-   "k": [
-    "A Time of CourageJohn Gwynne"
-   ]
-  },
-  {
-   "y": 2036,
-   "m": 9,
-   "k": [
-    "A Time of CourageJohn Gwynne"
-   ]
-  },
-  {
-   "y": 2037,
-   "m": 1,
-   "k": [
-    "A Time of DreadJohn Gwynne"
-   ]
-  },
-  {
-   "y": 2037,
-   "m": 2,
-   "k": [
-    "A Time of DreadJohn Gwynne"
-   ]
-  },
-  {
-   "y": 2037,
+   "y": 2034,
    "m": 3,
    "k": [
-    "A Time of BloodJohn Gwynne"
+    "A Time of CourageJohn Gwynne"
    ]
   },
   {
-   "y": 2037,
+   "y": 2034,
    "m": 4,
-   "k": [
-    "A Time of BloodJohn Gwynne"
-   ]
-  },
-  {
-   "y": 2037,
-   "m": 5,
-   "k": [
-    "A Time of CourageJohn Gwynne"
-   ]
-  },
-  {
-   "y": 2037,
-   "m": 6,
-   "k": [
-    "A Time of CourageJohn Gwynne"
-   ]
-  },
-  {
-   "y": 2037,
-   "m": 7,
    "k": [
     "The Shadow of the GodsJohn Gwynne"
    ]
   },
   {
-   "y": 2037,
-   "m": 8,
+   "y": 2034,
+   "m": 5,
    "k": [
     "The Hunger of the GodsJohn Gwynne"
    ]
   },
   {
-   "y": 2037,
-   "m": 9,
+   "y": 2034,
+   "m": 6,
    "k": [
     "The Fury of the GodsJohn Gwynne"
    ]
