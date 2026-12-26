@@ -375,6 +375,14 @@
    "n": 0,
    "g": "T",
    "p": 1184
+  },
+  {
+   "t": "Siddhartha",
+   "a": "Herman Hesse",
+   "s": "",
+   "n": 0,
+   "g": "C",
+   "p": 152
   }
  ],
  "rd": {
@@ -521,7 +529,7 @@
    "k": [
     "The Way of KingsBrandon Sanderson",
     "CoffeelandAugustine Sedgewick",
-    "The Summer My Mother Had Green EyesTatiana Țîbuleac"
+    "SiddharthaHerman Hesse"
    ]
   },
   {
@@ -583,7 +591,7 @@
    "m": 8,
    "k": [
     "Zonal MarkingMichael W. Cox",
-    "The Discourses of EpictetusEpictetus",
+    "The Summer My Mother Had Green EyesTatiana Țîbuleac",
     "The Evening and the MorningKen Follett"
    ]
   },
@@ -620,7 +628,7 @@
    "k": [
     "ThunderheadNeal Shusterman",
     "The Hotel YearsJoseph Roth",
-    "The Divine ComedyDante Alighieri"
+    "The Discourses of EpictetusEpictetus"
    ]
   },
   {
@@ -692,7 +700,7 @@
    "k": [
     "The Drowning FaithR. F. Kuang",
     "The Dawn of EverythingDavid Graeber & David Wengrow",
-    "The OdysseyHomer"
+    "The Divine ComedyDante Alighieri"
    ]
   },
   {
@@ -799,17 +807,17 @@
    "m": 8,
    "k": [
     "The Looming TowerLawrence Wright",
-    "A Moveable FeastErnest Hemingway",
-    "Blood Over Bright HavenM. L. Wang"
+    "The OdysseyHomer",
+    "EndymionDan Simmons"
    ]
   },
   {
    "y": 2030,
    "m": 9,
    "k": [
-    "EndymionDan Simmons",
-    "Murder on the Orient ExpressAgatha Christie",
-    "Empire of the VampireJay Kristoff"
+    "ItStephen King",
+    "The Bear and the NightingaleKatherine Arden",
+    "I Who Have Never Known MenJacqueline Harpman"
    ]
   },
   {
@@ -818,25 +826,25 @@
    "k": [
     "Noble HouseJames Clavell",
     "Ship of MagicRobin Hobb",
-    "GravityGeorge Gamow"
+    "Murder on the Orient ExpressAgatha Christie"
    ]
   },
   {
    "y": 2030,
    "m": 11,
    "k": [
-    "Empire of the DamnedJay Kristoff",
     "The Rise of EndymionDan Simmons",
-    "The Structure of Magic IRichard Bandler"
+    "The Girl in the TowerKatherine Arden",
+    "Say NothingPatrick Radden Keefe"
    ]
   },
   {
    "y": 2031,
    "m": 0,
    "k": [
-    "Say NothingPatrick Radden Keefe",
-    "Mad ShipRobin Hobb",
-    "I Who Have Never Known MenJacqueline Harpman"
+    "The MosquitoTimothy C. Winegard",
+    "A Moveable FeastErnest Hemingway",
+    "Blood Over Bright HavenM. L. Wang"
    ]
   },
   {
@@ -844,70 +852,70 @@
    "m": 1,
    "k": [
     "WhirlwindJames Clavell",
-    "The Bear and the NightingaleKatherine Arden",
-    "Klara and the SunKazuo Ishiguro"
+    "The Winter of the WitchKatherine Arden",
+    "GravityGeorge Gamow"
    ]
   },
   {
    "y": 2031,
    "m": 2,
    "k": [
-    "Empire of the DawnJay Kristoff",
+    "Mad ShipRobin Hobb",
     "The Three-Body ProblemLiu Cixin",
-    "Death from the Skies!Philip Plait"
+    "The Structure of Magic IRichard Bandler"
    ]
   },
   {
    "y": 2031,
    "m": 3,
    "k": [
-    "Ship of DestinyRobin Hobb",
-    "The MosquitoTimothy C. Winegard",
-    "Rendezvous with RamaArthur C. Clarke"
+    "KindredRebecca Wragg Sykes",
+    "Dark MatterBlake Crouch",
+    "BabelR. F. Kuang"
    ]
   },
   {
    "y": 2031,
    "m": 4,
    "k": [
-    "The Girl in the TowerKatherine Arden",
-    "KindredRebecca Wragg Sykes",
-    "The Dark ForestLiu Cixin"
+    "Ship of DestinyRobin Hobb",
+    "The Rise and Fall of the DinosaursSteve Brusatte",
+    "Klara and the SunKazuo Ishiguro"
    ]
   },
   {
    "y": 2031,
    "m": 5,
    "k": [
-    "Dark MatterBlake Crouch",
-    "The Rise and Fall of the DinosaursSteve Brusatte",
-    "Fool's ErrandRobin Hobb"
+    "The Dark ForestLiu Cixin",
+    "Mafia RepublicJohn Dickie",
+    "The Fifth SeasonN. K. Jemisin"
    ]
   },
   {
    "y": 2031,
    "m": 6,
    "k": [
-    "The Winter of the WitchKatherine Arden",
-    "Death's EndLiu Cixin",
-    "Mafia RepublicJohn Dickie"
+    "DuneFrank Herbert",
+    "Fool's ErrandRobin Hobb",
+    "Death from the Skies!Philip Plait"
    ]
   },
   {
    "y": 2031,
    "m": 7,
    "k": [
-    "Golden FoolRobin Hobb",
-    "DuneFrank Herbert",
-    "The Wager: A Tale of Shipwreck, Mutiny and MurderDavid Grann"
+    "The Obelisk GateN. K. Jemisin",
+    "Death's EndLiu Cixin",
+    "Lost MoonJim Lovell, Jeffrey Kluger"
    ]
   },
   {
    "y": 2031,
    "m": 8,
    "k": [
-    "Lost MoonJim Lovell, Jeffrey Kluger",
-    "The Count of Monte CristoAlexandre Dumas",
+    "A Short History of Nearly EverythingBill Bryson",
+    "Golden FoolRobin Hobb",
     "The Other ValleyScott Alexander Howard"
    ]
   },
@@ -915,8 +923,8 @@
    "y": 2031,
    "m": 9,
    "k": [
-    "ItStephen King",
     "The Blade ItselfJoe Abercrombie",
+    "GulagAnne Applebaum",
     "Service ModelAdrian Tchaikovsky"
    ]
   },
@@ -924,9 +932,9 @@
    "y": 2031,
    "m": 10,
    "k": [
+    "The Stone SkyN. K. Jemisin",
     "Fool's FateRobin Hobb",
-    "GulagAnne Applebaum",
-    "Consider PhlebasIain M. Banks"
+    "The Wager: A Tale of Shipwreck, Mutiny and MurderDavid Grann"
    ]
   },
   {
@@ -934,26 +942,26 @@
    "m": 11,
    "k": [
     "Before They Are HangedJoe Abercrombie",
-    "A Short History of Nearly EverythingBill Bryson",
-    "The Fifth SeasonN. K. Jemisin"
+    "The Sixth ExtinctionElizabeth Kolbert",
+    "Empire of SilenceChristopher Ruocchio"
    ]
   },
   {
    "y": 2032,
    "m": 0,
    "k": [
-    "The Sixth ExtinctionElizabeth Kolbert",
-    "The Player of GamesIain M. Banks",
-    "Dragon KeeperRobin Hobb"
+    "Midnight in ChernobylAdam Higginbotham",
+    "Dragon KeeperRobin Hobb",
+    "Consider PhlebasIain M. Banks"
    ]
   },
   {
    "y": 2032,
    "m": 1,
    "k": [
-    "The Obelisk GateN. K. Jemisin",
-    "Midnight in ChernobylAdam Higginbotham",
-    "Last Argument of KingsJoe Abercrombie"
+    "Last Argument of KingsJoe Abercrombie",
+    "Howling DarkChristopher Ruocchio",
+    "The Sports GeneDavid Epstein"
    ]
   },
   {
@@ -961,7 +969,7 @@
    "m": 2,
    "k": [
     "Dragon HavenRobin Hobb",
-    "Use of WeaponsIain M. Banks",
+    "The Player of GamesIain M. Banks",
     "Inverting the PyramidJonathan Wilson"
    ]
   },
@@ -969,54 +977,54 @@
    "y": 2032,
    "m": 3,
    "k": [
-    "The Sports GeneDavid Epstein",
-    "Best Served ColdJoe Abercrombie",
-    "Death by Black HoleNeil deGrasse Tyson"
+    "Demon in WhiteChristopher Ruocchio",
+    "Death by Black HoleNeil deGrasse Tyson",
+    "Best Served ColdJoe Abercrombie"
    ]
   },
   {
    "y": 2032,
    "m": 4,
    "k": [
-    "The Stone SkyN. K. Jemisin",
+    "City of DragonsRobin Hobb",
     "The Last Emperor of MexicoEdward Shawcross",
-    "The State of the ArtIain M. Banks"
+    "Use of WeaponsIain M. Banks"
    ]
   },
   {
    "y": 2032,
    "m": 5,
    "k": [
-    "City of DragonsRobin Hobb",
-    "Empire of SilenceChristopher Ruocchio",
-    "Endurance: A Year in Space, A Lifetime of DiscoveryScott Kelly, Margaret Lazarus Dean"
+    "Kingdoms of DeathChristopher Ruocchio",
+    "Bury My Heart at Wounded KneeDee Brown",
+    "The HeroesJoe Abercrombie"
    ]
   },
   {
    "y": 2032,
    "m": 6,
    "k": [
-    "The HeroesJoe Abercrombie",
-    "ExcessionIain M. Banks",
-    "Memory RescueDaniel G. Amen"
+    "The State of the ArtIain M. Banks",
+    "Blood of DragonsRobin Hobb",
+    "Plagues upon the EarthKyle Harper"
    ]
   },
   {
    "y": 2032,
    "m": 7,
    "k": [
-    "Blood of DragonsRobin Hobb",
-    "Howling DarkChristopher Ruocchio",
-    "Bringing Columbia HomeMichael D. Leinbach, Jonathan H. Ward"
+    "Red CountryJoe Abercrombie",
+    "Ashes of ManChristopher Ruocchio",
+    "Endurance: A Year in Space, A Lifetime of DiscoveryScott Kelly, Margaret Lazarus Dean"
    ]
   },
   {
    "y": 2032,
    "m": 8,
    "k": [
-    "Bury My Heart at Wounded KneeDee Brown",
-    "Red CountryJoe Abercrombie",
-    "InversionsIain M. Banks"
+    "The Count of Monte CristoAlexandre Dumas",
+    "Sources of PowerGary Klein",
+    "Rendezvous with RamaArthur C. Clarke"
    ]
   },
   {
@@ -1024,17 +1032,17 @@
    "m": 9,
    "k": [
     "Fool's AssassinRobin Hobb",
-    "Demon in WhiteChristopher Ruocchio",
-    "Sources of PowerGary Klein"
+    "ExcessionIain M. Banks",
+    "Sharp EndsJoe Abercrombie"
    ]
   },
   {
    "y": 2032,
    "m": 10,
    "k": [
-    "Sharp EndsJoe Abercrombie",
-    "Look to WindwardIain M. Banks",
-    "Challenger: A True Story of Heroism and Disaster on the Edge of SpaceAdam Higginbotham"
+    "Disquiet GodsChristopher Ruocchio",
+    "Empire of the VampireJay Kristoff",
+    "Memory RescueDaniel G. Amen"
    ]
   },
   {
@@ -1042,43 +1050,43 @@
    "m": 11,
    "k": [
     "Fool's QuestRobin Hobb",
-    "Kingdoms of DeathChristopher Ruocchio",
-    "Into Thin AirJon Krakauer"
+    "Challenger: A True Story of Heroism and Disaster on the Edge of SpaceAdam Higginbotham",
+    "InversionsIain M. Banks"
    ]
   },
   {
    "y": 2033,
    "m": 0,
    "k": [
-    "Plagues upon the EarthKyle Harper",
     "A Little HatredJoe Abercrombie",
-    "MatterIain M. Banks"
+    "Bringing Columbia HomeMichael D. Leinbach, Jonathan H. Ward",
+    "Shadows Upon TimeChristopher Ruocchio"
    ]
   },
   {
    "y": 2033,
    "m": 1,
    "k": [
-    "Assassin's FateRobin Hobb",
-    "Ashes of ManChristopher Ruocchio",
-    "Carthage: A New HistoryEve MacDonald"
+    "Empire of the DamnedJay Kristoff",
+    "Look to WindwardIain M. Banks",
+    "Into Thin AirJon Krakauer"
    ]
   },
   {
    "y": 2033,
    "m": 2,
    "k": [
+    "Assassin's FateRobin Hobb",
     "The Trouble with PeaceJoe Abercrombie",
-    "Surface DetailIain M. Banks",
-    "The Story of BirdsSteve Brusatte"
+    "Carthage: A New HistoryEve MacDonald"
    ]
   },
   {
    "y": 2033,
    "m": 3,
    "k": [
-    "Disquiet GodsChristopher Ruocchio",
-    "Biological WarAnnie Jacobsen",
+    "MatterIain M. Banks",
+    "The Story of BirdsSteve Brusatte",
     "The Daughters' WarChristopher Buehlman"
    ]
   },
@@ -1086,18 +1094,18 @@
    "y": 2033,
    "m": 4,
    "k": [
-    "The Wisdom of CrowdsJoe Abercrombie",
-    "SPQRMary Beard",
-    "The Hydrogen SonataIain M. Banks"
+    "Empire of the DawnJay Kristoff",
+    "Biological WarAnnie Jacobsen",
+    "The Wisdom of CrowdsJoe Abercrombie"
    ]
   },
   {
    "y": 2033,
    "m": 5,
    "k": [
-    "Shadows Upon TimeChristopher Ruocchio",
-    "The Blacktongue ThiefChristopher Buehlman",
-    "Cello’s GateMaurice Africh"
+    "Surface DetailIain M. Banks",
+    "SPQRMary Beard",
+    "The Blacktongue ThiefChristopher Buehlman"
    ]
   },
   {
@@ -1105,7 +1113,7 @@
    "m": 6,
    "k": [
     "The Great Change (and Other Lies)Joe Abercrombie",
-    "BabelR. F. Kuang",
+    "Cello’s GateMaurice Africh",
     "The Shadow of What Was LostJames Islington"
    ]
   },
@@ -1114,7 +1122,7 @@
    "m": 7,
    "k": [
     "The Thrice-Bound FoolChristopher Buehlman",
-    "The Will of the ManyJames Islington",
+    "The Hydrogen SonataIain M. Banks",
     "Because I Killed HimEdith Birde"
    ]
   },
@@ -1123,25 +1131,26 @@
    "m": 8,
    "k": [
     "An Echo of Things to ComeJames Islington",
-    "MaliceJohn Gwynne",
-    "The Name of the WindPatrick Rothfuss"
+    "The Will of the ManyJames Islington",
+    "MaliceJohn Gwynne"
    ]
   },
   {
    "y": 2033,
    "m": 9,
    "k": [
+    "The Name of the WindPatrick Rothfuss",
     "The Strength of the FewJames Islington",
-    "ValourJohn Gwynne",
-    "The Light of All That FallsJames Islington"
+    "ValourJohn Gwynne"
    ]
   },
   {
    "y": 2033,
    "m": 10,
    "k": [
-    "The Wise Man's FearPatrick Rothfuss",
-    "RuinJohn Gwynne"
+    "The Light of All That FallsJames Islington",
+    "RuinJohn Gwynne",
+    "The Wise Man's FearPatrick Rothfuss"
    ]
   },
   {
