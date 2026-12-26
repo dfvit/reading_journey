@@ -383,7 +383,7 @@
   "Golden SonPierce Brown": true,
   "HavocChristopher Bollen": true,
   "Project Hail MaryAndy Weir": true,
-  "Mistborn: The Final EmpireBrandon Sanderson": true,
+  "Mistborn: The Final EmpireBrandon Sanderson": false,
   "King SorrowJoe Hill": true,
   "The BeesLaline Paull": true,
   "The Pirate QueenAriel Lawhon": true
@@ -393,7 +393,6 @@
    "y": 2026,
    "m": 11,
    "k": [
-    "The Well of AscensionBrandon Sanderson",
     "The Restaurant at the End of the UniverseDouglas Adams",
     "The Lions of Al-RassanGuy Gavriel Kay"
    ]
@@ -411,7 +410,6 @@
    "y": 2027,
    "m": 1,
    "k": [
-    "The Hero of AgesBrandon Sanderson",
     "Morning StarPierce Brown",
     "Anne of Green GablesL. M. Montgomery"
    ]
@@ -430,7 +428,6 @@
    "m": 3,
    "k": [
     "The Dungeon Anarchist's CookbookMatt Dinniman",
-    "Tress of the Emerald SeaBrandon Sanderson",
     "Persian FireTom Holland"
    ]
   },
@@ -448,7 +445,6 @@
    "m": 5,
    "k": [
     "So Long, and Thanks for All the FishDouglas Adams",
-    "The Alloy of LawBrandon Sanderson",
     "StalinSimon Sebag Montefiore"
    ]
   },
@@ -458,14 +454,14 @@
    "k": [
     "The Gate of the Feral GodsMatt Dinniman",
     "Baptism of FireAndrzej Sapkowski",
-    "BananaDan Koeppel"
+    "BananaDan Koeppel",
+    "Mistborn: The Final EmpireBrandon Sanderson"
    ]
   },
   {
    "y": 2027,
    "m": 7,
    "k": [
-    "Shadows of SelfBrandon Sanderson",
     "Dark AgePierce Brown",
     "Genghis Khan and the Making of the Modern WorldJack Weatherford"
    ]
@@ -483,7 +479,6 @@
    "y": 2027,
    "m": 9,
    "k": [
-    "The Bands of MourningBrandon Sanderson",
     "The Last House on Needless StreetCatriona Ward",
     "The Butcher's MasqueradeMatt Dinniman"
    ]
@@ -501,7 +496,6 @@
    "y": 2027,
    "m": 11,
    "k": [
-    "Yumi and the Nightmare PainterBrandon Sanderson",
     "And Another Thing...Eoin Colfer",
     "East of EdenJohn Steinbeck"
    ]
@@ -519,7 +513,6 @@
    "y": 2028,
    "m": 1,
    "k": [
-    "The Way of KingsBrandon Sanderson",
     "CoffeelandAugustine Sedgewick",
     "The Summer My Mother Had Green EyesTatiana Țîbuleac"
    ]
@@ -538,7 +531,6 @@
    "m": 3,
    "k": [
     "This Inevitable RuinMatt Dinniman",
-    "Words of RadianceBrandon Sanderson",
     "On WritingErnest Hemingway"
    ]
   },
@@ -555,7 +547,6 @@
    "y": 2028,
    "m": 5,
    "k": [
-    "OathbringerBrandon Sanderson",
     "The Kaiju Preservation SocietyJohn Scalzi",
     "Astrophysics for People in a HurryNeil deGrasse Tyson"
    ]
@@ -573,7 +564,6 @@
    "y": 2028,
    "m": 7,
    "k": [
-    "Rhythm of WarBrandon Sanderson",
     "To Be Taught, If FortunateBecky Chambers",
     "Crossroads of RavensAndrzej Sapkowski"
    ]
@@ -591,7 +581,6 @@
    "y": 2028,
    "m": 9,
    "k": [
-    "The Lost MetalBrandon Sanderson",
     "The Library at Mount CharScott Hawkins",
     "ScytheNeal Shusterman"
    ]
@@ -609,7 +598,6 @@
    "y": 2028,
    "m": 11,
    "k": [
-    "The Fires of DecemberBrandon Sanderson",
     "Lonesome DoveLarry McMurtry",
     "StrengthsFinder 2.0Tom Rath"
    ]
@@ -627,7 +615,6 @@
    "y": 2029,
    "m": 1,
    "k": [
-    "Wind and TruthBrandon Sanderson",
     "The Culture CodeDaniel Coyle",
     "Notes from UndergroundFyodor Dostoevsky"
    ]
@@ -980,7 +967,8 @@
    "k": [
     "The Stone SkyN. K. Jemisin",
     "The Last Emperor of MexicoEdward Shawcross",
-    "The State of the ArtIain M. Banks"
+    "The State of the ArtIain M. Banks",
+    "The Well of AscensionBrandon Sanderson"
    ]
   },
   {
@@ -1149,7 +1137,8 @@
    "m": 11,
    "k": [
     "The Slow Regard of Silent ThingsPatrick Rothfuss",
-    "WrathJohn Gwynne"
+    "WrathJohn Gwynne",
+    "The Hero of AgesBrandon Sanderson"
    ]
   },
   {
@@ -1165,7 +1154,8 @@
    "m": 1,
    "k": [
     "A Time of BloodJohn Gwynne",
-    "The Lightning TreePatrick Rothfuss"
+    "The Lightning TreePatrick Rothfuss",
+    "Tress of the Emerald SeaBrandon Sanderson"
    ]
   },
   {
@@ -1173,7 +1163,8 @@
    "m": 2,
    "k": [
     "A Time of CourageJohn Gwynne",
-    "How Old Holly Came to BePatrick Rothfuss"
+    "How Old Holly Came to BePatrick Rothfuss",
+    "The Alloy of LawBrandon Sanderson"
    ]
   },
   {
@@ -1187,7 +1178,8 @@
    "y": 2034,
    "m": 4,
    "k": [
-    "The Hunger of the GodsJohn Gwynne"
+    "The Hunger of the GodsJohn Gwynne",
+    "Shadows of SelfBrandon Sanderson"
    ]
   },
   {
@@ -1195,6 +1187,69 @@
    "m": 5,
    "k": [
     "The Fury of the GodsJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2034,
+   "m": 6,
+   "k": [
+    "The Bands of MourningBrandon Sanderson"
+   ]
+  },
+  {
+   "y": 2034,
+   "m": 7,
+   "k": [
+    "Yumi and the Nightmare PainterBrandon Sanderson"
+   ]
+  },
+  {
+   "y": 2034,
+   "m": 8,
+   "k": [
+    "The Way of KingsBrandon Sanderson"
+   ]
+  },
+  {
+   "y": 2034,
+   "m": 9,
+   "k": [
+    "Words of RadianceBrandon Sanderson"
+   ]
+  },
+  {
+   "y": 2034,
+   "m": 10,
+   "k": [
+    "OathbringerBrandon Sanderson"
+   ]
+  },
+  {
+   "y": 2034,
+   "m": 11,
+   "k": [
+    "Rhythm of WarBrandon Sanderson"
+   ]
+  },
+  {
+   "y": 2035,
+   "m": 0,
+   "k": [
+    "The Lost MetalBrandon Sanderson"
+   ]
+  },
+  {
+   "y": 2035,
+   "m": 1,
+   "k": [
+    "The Fires of DecemberBrandon Sanderson"
+   ]
+  },
+  {
+   "y": 2035,
+   "m": 2,
+   "k": [
+    "Wind and TruthBrandon Sanderson"
    ]
   }
  ]
