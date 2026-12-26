@@ -384,6 +384,8 @@ const DARK=/Abercrombie|Poppy|Dragon Republic|Burning|Needless|Mount Char|Betwee
 // Reading chains: books that must be read in this exact order across sub-series
 const CH={Cosmere:['Mistborn: The Final Empire','The Well of Ascension','The Hero of Ages','Tress of the Emerald Sea','The Alloy of Law','Shadows of Self','The Bands of Mourning','Yumi and the Nightmare Painter','The Way of Kings','Words of Radiance','Oathbringer','Rhythm of War','The Lost Metal','The Fires of December','Wind and Truth'],
  Gwynne:['Malice','Valour','Ruin','Wrath','A Time of Dread','A Time of Blood','A Time of Courage','The Shadow of the Gods','The Hunger of the Gods','The Fury of the Gods']};
+// Series you are already part-way through even if earlier books aren't in the list (names exactly as in the Series column)
+const STARTED=new Set(["Red Rising Saga","Dungeon Crawler Carl","Hitchhiker's Guide","The Witcher"]);
 const MN=['January','February','March','April','May','June','July','August','September','October','November','December'];
 const $=id=>document.getElementById(id);
 const ld=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}};
@@ -398,6 +400,8 @@ function setBooks(){books=base.concat(EX.map(x=>({...x,x:1})));books.forEach(b=>
 // Builds the plan for every unread book, starting this month. Read books are left out (they show under "Finished").
 function plan(){
  const done=new Set(books.filter(b=>rd[key(b)])),last={};sched=[];
+ const lo={};books.forEach(b=>{const k=K(b);if(k)lo[k]=Math.min(lo[k]??99,N(b))});
+ books.forEach(b=>{const k=K(b);if(k&&last[k]===undefined&&(rd[key(b)]||STARTED.has(k)||lo[k]>1))last[k]=-3});
  const now=new Date();let Y=Math.max(2026,now.getFullYear()),M=Y==2026?Math.max(9,now.getMonth()):now.getMonth(),mi=0;
  const GS=books.find(b=>b.t=='Golden Son'),BF=books.find(b=>b.t=='Between Two Fires');
  const avail=()=>books.filter(b=>!done.has(b)&&(!K(b)||!books.some(o=>K(o)==K(b)&&!done.has(o)&&N(o)<N(b))));
