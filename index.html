@@ -44,6 +44,7 @@ dialog{background:var(--card);color:var(--ink);border:1px solid var(--line);bord
 #nav .ny{display:flex;align-items:center;flex:none;border:0;border-right:2px solid var(--line);margin:0 8px 0 0;padding:0 8px 0 0}
 #nav .nm{display:flex}#nav .yl{padding:8px 10px;font-size:14px}#nav .nm a{padding:9px 10px;font-size:12px;white-space:nowrap}#toast{bottom:70px}}
 
+.act{margin-top:auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding-top:8px}.act .rd{margin:0;padding:0}.rn{padding:6px 12px;font-size:13px}.rn.sec{color:var(--ink)}
 </style></head><body>
 <header><h1>📚 The Reading Journey</h1><p>3 books a month · ~1,500 pages · seasonal themes · starting October 2026</p><div class="stats" id="stats"></div></header>
 <div class="filters">
@@ -384,14 +385,14 @@ const DARK=/Abercrombie|Poppy|Dragon Republic|Burning|Needless|Mount Char|Betwee
 // Reading chains: books that must be read in this exact order across sub-series
 const CH={Cosmere:['Mistborn: The Final Empire','The Well of Ascension','The Hero of Ages','Tress of the Emerald Sea','The Alloy of Law','Shadows of Self','The Bands of Mourning','Yumi and the Nightmare Painter','The Way of Kings','Words of Radiance','Oathbringer','Rhythm of War','The Lost Metal','The Fires of December','Wind and Truth'],
  Gwynne:['Malice','Valour','Ruin','Wrath','A Time of Dread','A Time of Blood','A Time of Courage','The Shadow of the Gods','The Hunger of the Gods','The Fury of the Gods']};
-// Series you are already part-way through even if earlier books aren't in the list (names exactly as in the Series column)
+// Series you are already part-way through even if earlier books aren't in the list (add names exactly as in the Series column)
 const STARTED=new Set(["Red Rising Saga","Dungeon Crawler Carl","Hitchhiker's Guide","The Witcher"]);
 const MN=['January','February','March','April','May','June','July','August','September','October','November','December'];
 const $=id=>document.getElementById(id);
 const ld=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}};
-let qu=0;const sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}if(!qu&&(k=='ex'||k=='rd'||k=='plan'))push()};
+let qu=0;const sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}if(!qu&&(k=='ex'||k=='rd'||k=='rn'||k=='plan'))push()};
 const fresh=(()=>{try{return !localStorage.getItem('plan')&&!localStorage.getItem('rd')}catch(e){return true}})();
-const rd=ld('rd',{}),cv=ld('cv',{}),EX=ld('ex',[]);
+const rd=ld('rd',{}),cv=ld('cv',{}),EX=ld('ex',[]),rn=ld('rn',{});
 let books=[],sched=[],au='';const base=[];
 RAW.split('\n').forEach(l=>{if(l[0]=='#')au=l.slice(1);else{const[t,s,n,g,p]=l.split('|');base.push({t,a:au,s,n:+n||0,g,p:+p})}});
 const K=b=>b.c||b.s,N=b=>b.c?b.o:b.n,key=b=>b.t+b.a;
@@ -409,7 +410,7 @@ function plan(){
   const pick=[];let tot=0;
   const take=b=>{pick.push(b);done.add(b);tot+=b.p;if(K(b))last[K(b)]=mi};
   const ip=new Set(books.filter(x=>K(x)&&last[K(x)]!==undefined&&!done.has(x)).map(K));
-  if(mi==0)[GS,BF].forEach(b=>b&&!done.has(b)&&take(b));
+  if(mi==0)books.filter(b=>rn[key(b)]&&!done.has(b)).slice(0,3).forEach(take);
   while(pick.length<3&&done.size<books.length){
    let best=null,bs=-9e9;
    for(const b of avail()){
@@ -518,7 +519,8 @@ function apply(d,merge){
  if(merge){const have=new Set(ex.map(x=>x.t+x.a));EX.forEach(x=>{if(!have.has(x.t+x.a))ex.push(x)});Object.keys(rd).forEach(k=>{if(rd[k])r[k]=true});try{localStorage.removeItem('plan')}catch(e){}}
  else if(d.plan){try{localStorage.setItem('plan',JSON.stringify(d.plan))}catch(e){}}
  EX.splice(0,EX.length,...ex);Object.keys(rd).forEach(k=>delete rd[k]);Object.assign(rd,r);
- sv('ex',EX);sv('rd',rd);qu=0;setBooks();loadPlan();fillFilters();render();
+ if(d.rn){Object.keys(rn).forEach(k=>delete rn[k]);Object.assign(rn,d.rn)}
+ sv('ex',EX);sv('rd',rd);sv('rn',rn);qu=0;setBooks();loadPlan();fillFilters();render();
 }
 async function pull(merge){
  if(!(gh&&gh.repo))return;
@@ -536,7 +538,7 @@ async function boot(){
 function push(){if(!(gh&&gh.token&&gh.repo))return;pend=1;clearTimeout(saveT);saveT=setTimeout(()=>doPush(0),1200)}
 async function doPush(retry){
  if(!pulled){pend=0;return}
- const body={message:'Update reading list',branch:gh.branch||'main',content:b64e(JSON.stringify({ex:EX,rd,plan:ld('plan',[])},null,1))};if(sha)body.sha=sha;
+ const body={message:'Update reading list',branch:gh.branch||'main',content:b64e(JSON.stringify({ex:EX,rd,rn,plan:ld('plan',[])},null,1))};if(sha)body.sha=sha;
  try{const r=await fetch(apiU(),{method:'PUT',headers:{...hd(),'Content-Type':'application/json'},body:JSON.stringify(body)});
   if(r.ok){sha=(await r.json()).content.sha;pend=0;toast('Saved to GitHub ✓');return}
   if((r.status==409||r.status==422)&&!retry){const g=await fetch(apiU()+ref(),{headers:hd()});sha=g.ok?(await g.json()).sha:null;return doPush(1)}
@@ -567,7 +569,7 @@ async function find(b){
  if(ok){cv[k]=0;sv('cv',cv)}return 0}
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const el=e.target,b=books[+el.dataset.i];if(!b)return;
  qp=qp.then(async()=>{const id=await find(b);if(!id)return;const im=new Image();im.alt=b.t;im.onload=()=>{el.innerHTML='';el.appendChild(im)};im.src=`https://covers.openlibrary.org/b/id/${id}-M.jpg?default=false`;await new Promise(r=>setTimeout(r,120))})}),{rootMargin:'400px'});
-// ---- timeline ----g
+// ---- timeline ----
 let spy;const narrow=()=>matchMedia('(max-width:700px)').matches;
 function buildNav(){
  const nav=$('nav'),secs=[...document.querySelectorAll('.month[id]')],by={};
@@ -582,8 +584,9 @@ function buildNav(){
 }
 // ---- render ----
 const closed=new Set(['fin']);let init=0,ign=0;
-function card(b){const k=key(b),now=!rd[k]&&(b.t=='Golden Son'||b.t=='Between Two Fires');
- return `<div class="card${rd[k]?' read':''}">${now?'<span class="now">Reading now</span>':''}${b.x?`<button class="del" data-del="${esc(k)}" title="Remove from my list">✕</button>`:''}<div class="cv" data-i="${books.indexOf(b)}">${esc(b.t)}</div><div class="bd"><h3>${esc(b.t)}</h3><div class="au">${esc(b.a)}</div><div class="tags"><span class="g">${GN[b.g]}</span><span>${b.p} pp</span>${b.s?`<span>${esc(b.s)}${b.n?' #'+b.n:''}</span>`:''}${b.x?'<span>Added by you</span>':''}</div><label class="rd"><input type="checkbox" data-k="${esc(k)}" ${rd[k]?'checked':''}><span>${rd[k]?'Read':'Mark as read'}</span></label></div></div>`}
+function card(b){const k=key(b),now=!rd[k]&&rn[k];
+ return `<div class="card${rd[k]?' read':''}">${now?'<span class="now">Reading now</span>':''}${b.x?`<button class="del" data-del="${esc(k)}" title="Remove from my list">✕</button>`:''}<div class="cv" data-i="${books.indexOf(b)}">${esc(b.t)}</div><div class="bd"><h3>${esc(b.t)}</h3><div class="au">${esc(b.a)}</div><div class="tags"><span class="g">${GN[b.g]}</span><span>${b.p} pp</span>${b.s?`<span>${esc(b.s)}${b.n?' #'+b.n:''}</span>`:''}${b.x?'<span>Added by you</span>':''}</div><div class="act"><label class="rd"><input type="checkbox" data-k="${esc(k)}" ${rd[k]?'checked':''}><span>${rd[k]?'Read':'Mark as read'}</span></label>${rd[k]?'':`<button class="rn sec" data-rn="${esc(k)}">${rn[k]?'Reading now ✓':'Start reading'}</button>`}</div></div></div>`}
+
 function render(){
  let inPlan=new Set(sched.flatMap(s=>s.b));
  const orph=books.filter(b=>!inPlan.has(b)&&!rd[key(b)]);
@@ -618,8 +621,9 @@ $('tg').onclick=()=>{const all=[...document.querySelectorAll('details.yr')],any=
 $('nav').addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();
  const el=$(a.dataset.t||a.dataset.y);if(!el)return;const d=el.closest('details');if(d)d.open=true;
  setTimeout(()=>window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-(narrow()?12:80),behavior:'smooth'}),40)});
-$('out').onchange=e=>{const k=e.target.dataset&&e.target.dataset.k;if(k){rd[k]=e.target.checked;sv('rd',rd);render()}};
-$('out').onclick=e=>{const d=e.target.closest('[data-del]');if(!d)return;const k=d.dataset.del,i=EX.findIndex(x=>x.t+x.a==k);
+$('out').onchange=e=>{const k=e.target.dataset&&e.target.dataset.k;if(k){rd[k]=e.target.checked;if(rd[k]){delete rn[k];sv('rn',rn)}sv('rd',rd);render()}};
+$('out').onclick=e=>{const r=e.target.closest('[data-rn]');if(r){const k=r.dataset.rn;if(rn[k])delete rn[k];else{rn[k]=true;toast('Marked as reading. Press ↻ Re-plan to build the plan around it.')}sv('rn',rn);render();return}
+ const d=e.target.closest('[data-del]');if(!d)return;const k=d.dataset.del,i=EX.findIndex(x=>x.t+x.a==k);
  if(i<0||!confirm('Remove this book from your list?'))return;EX.splice(i,1);sv('ex',EX);delete rd[k];sv('rd',rd);setBooks();loadPlan();savePlan();fillFilters();render()};
 $('rp').onclick=()=>{plan();fillFilters();render();const e=sched[0];toast(`Full re-plan done! Finished books moved to "Finished"; all unread books were rescheduled from ${e?MN[e.m]+' '+e.y:'now'}.`)};
 $('add').onclick=()=>$('dlg').showModal();
