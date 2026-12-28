@@ -361,14 +361,6 @@
    "p": 329
   },
   {
-   "t": "The Lions of Al-Rassan",
-   "a": "Guy Gavriel Kay",
-   "s": "",
-   "n": 0,
-   "g": "H",
-   "p": 510
-  },
-  {
    "t": "It",
    "a": "Stephen King",
    "s": "",
@@ -397,8 +389,7 @@
   "The Pirate QueenAriel Lawhon": true
  },
  "rn": {
-  "The Restaurant at the End of the UniverseDouglas Adams": true,
-  "The Lions of Al-RassanGuy Gavriel Kay": true
+  "The Restaurant at the End of the UniverseDouglas Adams": true
  },
  "plan": [
   {
@@ -406,7 +397,6 @@
    "m": 11,
    "k": [
     "The Restaurant at the End of the UniverseDouglas Adams",
-    "The Lions of Al-RassanGuy Gavriel Kay",
     "The Well of AscensionBrandon Sanderson"
    ]
   },
