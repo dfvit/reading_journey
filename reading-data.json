@@ -400,20 +400,11 @@
  "rn": {},
  "plan": [
   {
-   "y": 2026,
-   "m": 11,
-   "k": [
-    "The Restaurant at the End of the UniverseDouglas Adams",
-    "The Well of AscensionBrandon Sanderson",
-    "The Lions of Al-RassanGuy Gavriel Kay"
-   ]
-  },
-  {
    "y": 2027,
    "m": 0,
    "k": [
-    "Carl's Doomsday ScenarioMatt Dinniman",
-    "Blood of ElvesAndrzej Sapkowski",
+    "The Well of AscensionBrandon Sanderson",
+    "Life, the Universe and EverythingDouglas Adams",
     "The Rise and Fall of Ancient EgyptToby Wilkinson"
    ]
   },
@@ -421,8 +412,8 @@
    "y": 2027,
    "m": 1,
    "k": [
-    "The Hero of AgesBrandon Sanderson",
-    "Morning StarPierce Brown",
+    "Blood of ElvesAndrzej Sapkowski",
+    "Carl's Doomsday ScenarioMatt Dinniman",
     "Anne of Green GablesL. M. Montgomery"
    ]
   },
@@ -430,50 +421,59 @@
    "y": 2027,
    "m": 2,
    "k": [
-    "Life, the Universe and EverythingDouglas Adams",
-    "CirceMadeline Miller",
-    "The Chronicles of Narnia (Books 1–7)C.S. Lewis"
+    "The Hero of AgesBrandon Sanderson",
+    "Morning StarPierce Brown",
+    "BananaDan Koeppel"
    ]
   },
   {
    "y": 2027,
    "m": 3,
    "k": [
-    "The Dungeon Anarchist's CookbookMatt Dinniman",
-    "Tress of the Emerald SeaBrandon Sanderson",
-    "Persian FireTom Holland"
+    "So Long, and Thanks for All the FishDouglas Adams",
+    "The Story of ChinaMichael Wood",
+    "The Chronicles of Narnia (Books 1–7)C.S. Lewis"
    ]
   },
   {
    "y": 2027,
    "m": 4,
    "k": [
-    "The Time of ContemptAndrzej Sapkowski",
-    "Iron GoldPierce Brown",
-    "The Story of ChinaMichael Wood"
+    "Tress of the Emerald SeaBrandon Sanderson",
+    "The Dungeon Anarchist's CookbookMatt Dinniman",
+    "Persian FireTom Holland"
    ]
   },
   {
    "y": 2027,
    "m": 5,
    "k": [
-    "So Long, and Thanks for All the FishDouglas Adams",
-    "The Alloy of LawBrandon Sanderson",
-    "StalinSimon Sebag Montefiore"
+    "Iron GoldPierce Brown",
+    "The Time of ContemptAndrzej Sapkowski",
+    "The Culture CodeDaniel Coyle"
    ]
   },
   {
    "y": 2027,
    "m": 6,
    "k": [
-    "The Gate of the Feral GodsMatt Dinniman",
-    "Baptism of FireAndrzej Sapkowski",
-    "BananaDan Koeppel"
+    "Mostly HarmlessDouglas Adams",
+    "The Alloy of LawBrandon Sanderson",
+    "11/22/63Stephen King"
    ]
   },
   {
    "y": 2027,
    "m": 7,
+   "k": [
+    "The Gate of the Feral GodsMatt Dinniman",
+    "Baptism of FireAndrzej Sapkowski",
+    "The Lions of Al-RassanGuy Gavriel Kay"
+   ]
+  },
+  {
+   "y": 2027,
+   "m": 8,
    "k": [
     "Shadows of SelfBrandon Sanderson",
     "Dark AgePierce Brown",
@@ -482,63 +482,54 @@
   },
   {
    "y": 2027,
-   "m": 8,
-   "k": [
-    "Mostly HarmlessDouglas Adams",
-    "For Whom the Bell TollsErnest Hemingway",
-    "StalingradAntony Beevor"
-   ]
-  },
-  {
-   "y": 2027,
    "m": 9,
    "k": [
-    "The Bands of MourningBrandon Sanderson",
-    "The Last House on Needless StreetCatriona Ward",
-    "The Butcher's MasqueradeMatt Dinniman"
+    "LexiconMax Barry",
+    "And Another Thing...Eoin Colfer",
+    "For Whom the Bell TollsErnest Hemingway"
    ]
   },
   {
    "y": 2027,
    "m": 10,
    "k": [
-    "The Tower of SwallowsAndrzej Sapkowski",
-    "Light BringerPierce Brown",
-    "A Short Stay in HellSteven L. Peck"
+    "The Bands of MourningBrandon Sanderson",
+    "The Butcher's MasqueradeMatt Dinniman",
+    "The Last House on Needless StreetCatriona Ward"
    ]
   },
   {
    "y": 2027,
    "m": 11,
    "k": [
-    "Yumi and the Nightmare PainterBrandon Sanderson",
-    "And Another Thing...Eoin Colfer",
-    "East of EdenJohn Steinbeck"
+    "The Tower of SwallowsAndrzej Sapkowski",
+    "Light BringerPierce Brown",
+    "The End of Everything [Astrophysically Speaking]Katie Mack"
    ]
   },
   {
    "y": 2028,
    "m": 0,
    "k": [
-    "The Eye of the Bedlam BrideMatt Dinniman",
-    "The End of Everything [Astrophysically Speaking]Katie Mack",
-    "The IliadHomer"
+    "Yumi and the Nightmare PainterBrandon Sanderson",
+    "East of EdenJohn Steinbeck",
+    "CoffeelandAugustine Sedgewick"
    ]
   },
   {
    "y": 2028,
    "m": 1,
    "k": [
-    "The Way of KingsBrandon Sanderson",
-    "CoffeelandAugustine Sedgewick",
-    "SiddharthaHerman Hesse"
+    "The Eye of the Bedlam BrideMatt Dinniman",
+    "CirceMadeline Miller",
+    "The Summer My Mother Had Green EyesTatiana Țîbuleac"
    ]
   },
   {
    "y": 2028,
    "m": 2,
    "k": [
-    "The Lady of the LakeAndrzej Sapkowski",
+    "The Way of KingsBrandon Sanderson",
     "The MartianAndy Weir",
     "A Philosophy of WalkingFrédéric Gros"
    ]
@@ -547,135 +538,135 @@
    "y": 2028,
    "m": 3,
    "k": [
+    "The Lady of the LakeAndrzej Sapkowski",
     "This Inevitable RuinMatt Dinniman",
-    "Words of RadianceBrandon Sanderson",
-    "On WritingErnest Hemingway"
+    "The Hotel YearsJoseph Roth"
    ]
   },
   {
    "y": 2028,
    "m": 4,
    "k": [
-    "Season of StormsAndrzej Sapkowski",
-    "ShantaramGregory David Roberts",
-    "Horns, Strings, and HarmonyArthur H. Benade"
+    "Words of RadianceBrandon Sanderson",
+    "Playing With RealityKelly Clancy",
+    "To Be Taught, If FortunateBecky Chambers"
    ]
   },
   {
    "y": 2028,
    "m": 5,
    "k": [
-    "OathbringerBrandon Sanderson",
-    "The Kaiju Preservation SocietyJohn Scalzi",
-    "Astrophysics for People in a HurryNeil deGrasse Tyson"
+    "A Parade of HorriblesMatt Dinniman",
+    "Astrophysics for People in a HurryNeil deGrasse Tyson",
+    "Season of StormsAndrzej Sapkowski"
    ]
   },
   {
    "y": 2028,
    "m": 6,
    "k": [
-    "A Parade of HorriblesMatt Dinniman",
-    "Before the Coffee Gets ColdToshikazu Kawaguchi",
-    "LexiconMax Barry"
+    "OathbringerBrandon Sanderson",
+    "The Kaiju Preservation SocietyJohn Scalzi",
+    "A Short Stay in HellSteven L. Peck"
    ]
   },
   {
    "y": 2028,
    "m": 7,
    "k": [
-    "Rhythm of WarBrandon Sanderson",
-    "To Be Taught, If FortunateBecky Chambers",
-    "Crossroads of RavensAndrzej Sapkowski"
+    "Crossroads of RavensAndrzej Sapkowski",
+    "ShantaramGregory David Roberts",
+    "AnnihilationJeff VanderMeer"
    ]
   },
   {
    "y": 2028,
    "m": 8,
    "k": [
-    "Zonal MarkingMichael W. Cox",
-    "The Summer My Mother Had Green EyesTatiana Țîbuleac",
-    "The Evening and the MorningKen Follett"
+    "Rhythm of WarBrandon Sanderson",
+    "On WritingErnest Hemingway",
+    "SiddharthaHerman Hesse"
    ]
   },
   {
    "y": 2028,
    "m": 9,
    "k": [
-    "The Lost MetalBrandon Sanderson",
     "The Library at Mount CharScott Hawkins",
-    "ScytheNeal Shusterman"
+    "ScytheNeal Shusterman",
+    "The Poppy WarR. F. Kuang"
    ]
   },
   {
    "y": 2028,
    "m": 10,
    "k": [
-    "The Poppy WarR. F. Kuang",
-    "The Pillars of the EarthKen Follett",
-    "AnnihilationJeff VanderMeer"
+    "The Lost MetalBrandon Sanderson",
+    "The Evening and the MorningKen Follett",
+    "MagpieElizabeth Day"
    ]
   },
   {
    "y": 2028,
    "m": 11,
    "k": [
-    "The Fires of DecemberBrandon Sanderson",
-    "Lonesome DoveLarry McMurtry",
-    "StrengthsFinder 2.0Tom Rath"
+    "The Dragon RepublicR. F. Kuang",
+    "Zonal MarkingMichael W. Cox",
+    "One Thousand and One NightsHanan al-Shaykh"
    ]
   },
   {
    "y": 2029,
    "m": 0,
    "k": [
+    "The Fires of DecemberBrandon Sanderson",
     "ThunderheadNeal Shusterman",
-    "The Hotel YearsJoseph Roth",
-    "The Discourses of EpictetusEpictetus"
+    "The GreeksRoderick Beaton"
    ]
   },
   {
    "y": 2029,
    "m": 1,
    "k": [
-    "Wind and TruthBrandon Sanderson",
-    "The Culture CodeDaniel Coyle",
-    "Notes from UndergroundFyodor Dostoevsky"
+    "The Pillars of the EarthKen Follett",
+    "Before the Coffee Gets ColdToshikazu Kawaguchi",
+    "MeditationsMarcus Aurelius"
    ]
   },
   {
    "y": 2029,
    "m": 2,
    "k": [
-    "The Dragon RepublicR. F. Kuang",
-    "World Without EndKen Follett",
-    "SolarisStanisław Lem"
+    "The Burning GodR. F. Kuang",
+    "The TollNeal Shusterman",
+    "StrengthsFinder 2.0Tom Rath"
    ]
   },
   {
    "y": 2029,
    "m": 3,
    "k": [
-    "The TollNeal Shusterman",
-    "The GreeksRoderick Beaton",
-    "One Thousand and One NightsHanan al-Shaykh"
+    "Wind and TruthBrandon Sanderson",
+    "SolarisStanisław Lem",
+    "Horns, Strings, and HarmonyArthur H. Benade"
    ]
   },
   {
    "y": 2029,
    "m": 4,
    "k": [
-    "A Column of FireKen Follett",
-    "Playing With RealityKelly Clancy",
-    "A Wizard of EarthseaUrsula K. Le Guin"
+    "World Without EndKen Follett",
+    "King Leopold's GhostAdam Hochschild",
+    "The Drowning FaithR. F. Kuang"
    ]
   },
   {
    "y": 2029,
    "m": 5,
    "k": [
-    "The Burning GodR. F. Kuang",
     "GleaningsNeal Shusterman",
-    "King Leopold's GhostAdam Hochschild"
+    "The Dawn of EverythingDavid Graeber & David Wengrow",
+    "The HobbitJ.R.R. Tolkien"
    ]
   },
   {
@@ -683,53 +674,53 @@
    "m": 6,
    "k": [
     "ShroudAdrian Tchaikovsky",
-    "The HobbitJ.R.R. Tolkien",
-    "11/22/63Stephen King"
+    "Because I Killed HimEdith Birde",
+    "The RoadCormac McCarthy"
    ]
   },
   {
    "y": 2029,
    "m": 7,
    "k": [
-    "The Tombs of AtuanUrsula K. Le Guin",
-    "The Armor of LightKen Follett",
-    "RecursionBlake Crouch"
+    "A Column of FireKen Follett",
+    "The Fellowship of the RingJ.R.R. Tolkien",
+    "I Who Have Never Known MenJacqueline Harpman"
    ]
   },
   {
    "y": 2029,
    "m": 8,
    "k": [
-    "The Drowning FaithR. F. Kuang",
-    "The Dawn of EverythingDavid Graeber & David Wengrow",
-    "The Divine ComedyDante Alighieri"
+    "AssyriaEckart Frahm",
+    "The Discourses of EpictetusEpictetus",
+    "Assassin's ApprenticeRobin Hobb"
    ]
   },
   {
    "y": 2029,
    "m": 9,
    "k": [
-    "The Fellowship of the RingJ.R.R. Tolkien",
-    "MagpieElizabeth Day",
-    "Children of TimeAdrian Tchaikovsky"
+    "ItStephen King",
+    "The Two TowersJ.R.R. Tolkien",
+    "Notes from UndergroundFyodor Dostoevsky"
    ]
   },
   {
    "y": 2029,
    "m": 10,
    "k": [
-    "The Farthest ShoreUrsula K. Le Guin",
-    "ShogunJames Clavell",
-    "The RoadCormac McCarthy"
+    "The Armor of LightKen Follett",
+    "Royal AssassinRobin Hobb",
+    "Murder on the Orient ExpressAgatha Christie"
    ]
   },
   {
    "y": 2029,
    "m": 11,
    "k": [
-    "The Two TowersJ.R.R. Tolkien",
-    "AssyriaEckart Frahm",
-    "Children of RuinAdrian Tchaikovsky"
+    "The Return of the KingJ.R.R. Tolkien",
+    "Lonesome DoveLarry McMurtry",
+    "Man’s Search for MeaningViktor E. Frankl"
    ]
   },
   {
@@ -737,25 +728,25 @@
    "m": 0,
    "k": [
     "Wild SwansJung Chang",
-    "TrainspottingIrvine Welsh",
-    "TehanuUrsula K. Le Guin"
+    "The IliadHomer",
+    "RecursionBlake Crouch"
    ]
   },
   {
    "y": 2030,
    "m": 1,
    "k": [
-    "Tai-PanJames Clavell",
-    "The Return of the KingJ.R.R. Tolkien",
-    "MeditationsMarcus Aurelius"
+    "Assassin's QuestRobin Hobb",
+    "TrainspottingIrvine Welsh",
+    "The Rise and Reign of the MammalsSteve Brusatte"
    ]
   },
   {
    "y": 2030,
    "m": 2,
    "k": [
-    "Children of MemoryAdrian Tchaikovsky",
-    "Tales From EarthseaUrsula K. Le Guin",
+    "The Wolves of WarJohn Gwynne",
+    "HyperionDan Simmons",
     "DragonflyBryan Burrough"
    ]
   },
@@ -763,261 +754,261 @@
    "y": 2030,
    "m": 3,
    "k": [
-    "HyperionDan Simmons",
-    "The Rise and Reign of the MammalsSteve Brusatte",
-    "Assassin's ApprenticeRobin Hobb"
+    "The Looming TowerLawrence Wright",
+    "Exit PartyEmily St. John Mandel",
+    "Blood Over Bright HavenM. L. Wang"
    ]
   },
   {
    "y": 2030,
    "m": 4,
    "k": [
-    "Gai-JinJames Clavell",
-    "The Smart NeanderthalClive Finlayson",
-    "The Other WindUrsula K. Le Guin"
+    "Ship of MagicRobin Hobb",
+    "Say NothingPatrick Radden Keefe",
+    "A Moveable FeastErnest Hemingway"
    ]
   },
   {
    "y": 2030,
    "m": 5,
    "k": [
-    "Children of StrifeAdrian Tchaikovsky",
-    "Royal AssassinRobin Hobb",
-    "Man’s Search for MeaningViktor E. Frankl"
+    "The Fall of HyperionDan Simmons",
+    "The MosquitoTimothy C. Winegard",
+    "The Bear and the NightingaleKatherine Arden"
    ]
   },
   {
    "y": 2030,
    "m": 6,
    "k": [
-    "The Fall of HyperionDan Simmons",
-    "The Wolves of WarJohn Gwynne",
-    "King RatJames Clavell"
+    "The Three-Body ProblemLiu Cixin",
+    "Mad ShipRobin Hobb",
+    "The Smart NeanderthalClive Finlayson"
    ]
   },
   {
    "y": 2030,
    "m": 7,
    "k": [
-    "Assassin's QuestRobin Hobb",
-    "Exit PartyEmily St. John Mandel",
-    "Nuclear WarAnnie Jacobsen"
+    "The Girl in the TowerKatherine Arden",
+    "EndymionDan Simmons",
+    "KindredRebecca Wragg Sykes"
    ]
   },
   {
    "y": 2030,
    "m": 8,
    "k": [
-    "The Looming TowerLawrence Wright",
+    "Nuclear WarAnnie Jacobsen",
     "The OdysseyHomer",
-    "EndymionDan Simmons"
+    "The Dark ForestLiu Cixin"
    ]
   },
   {
    "y": 2030,
    "m": 9,
    "k": [
-    "ItStephen King",
-    "The Bear and the NightingaleKatherine Arden",
-    "I Who Have Never Known MenJacqueline Harpman"
+    "Ship of DestinyRobin Hobb",
+    "The Rise of EndymionDan Simmons",
+    "GravityGeorge Gamow"
    ]
   },
   {
    "y": 2030,
    "m": 10,
    "k": [
-    "Noble HouseJames Clavell",
-    "Ship of MagicRobin Hobb",
-    "Murder on the Orient ExpressAgatha Christie"
+    "The Winter of the WitchKatherine Arden",
+    "ShogunJames Clavell",
+    "The Structure of Magic IRichard Bandler"
    ]
   },
   {
    "y": 2030,
    "m": 11,
    "k": [
-    "The Rise of EndymionDan Simmons",
-    "The Girl in the TowerKatherine Arden",
-    "Say NothingPatrick Radden Keefe"
-   ]
-  },
-  {
-   "y": 2031,
-   "m": 0,
-   "k": [
-    "The MosquitoTimothy C. Winegard",
-    "A Moveable FeastErnest Hemingway",
-    "Blood Over Bright HavenM. L. Wang"
-   ]
-  },
-  {
-   "y": 2031,
-   "m": 1,
-   "k": [
-    "WhirlwindJames Clavell",
-    "The Winter of the WitchKatherine Arden",
-    "GravityGeorge Gamow"
-   ]
-  },
-  {
-   "y": 2031,
-   "m": 2,
-   "k": [
-    "Mad ShipRobin Hobb",
-    "The Three-Body ProblemLiu Cixin",
-    "The Structure of Magic IRichard Bandler"
-   ]
-  },
-  {
-   "y": 2031,
-   "m": 3,
-   "k": [
-    "KindredRebecca Wragg Sykes",
-    "Dark MatterBlake Crouch",
-    "BabelR. F. Kuang"
-   ]
-  },
-  {
-   "y": 2031,
-   "m": 4,
-   "k": [
-    "Ship of DestinyRobin Hobb",
-    "The Rise and Fall of the DinosaursSteve Brusatte",
-    "Klara and the SunKazuo Ishiguro"
-   ]
-  },
-  {
-   "y": 2031,
-   "m": 5,
-   "k": [
-    "The Dark ForestLiu Cixin",
-    "Mafia RepublicJohn Dickie",
-    "The Fifth SeasonN. K. Jemisin"
-   ]
-  },
-  {
-   "y": 2031,
-   "m": 6,
-   "k": [
-    "DuneFrank Herbert",
     "Fool's ErrandRobin Hobb",
+    "Death's EndLiu Cixin",
     "Death from the Skies!Philip Plait"
    ]
   },
   {
    "y": 2031,
+   "m": 0,
+   "k": [
+    "The Rise and Fall of the DinosaursSteve Brusatte",
+    "The Divine ComedyDante Alighieri",
+    "Tai-PanJames Clavell"
+   ]
+  },
+  {
+   "y": 2031,
+   "m": 1,
+   "k": [
+    "Golden FoolRobin Hobb",
+    "Mafia RepublicJohn Dickie",
+    "Dark MatterBlake Crouch"
+   ]
+  },
+  {
+   "y": 2031,
+   "m": 2,
+   "k": [
+    "The Fifth SeasonN. K. Jemisin",
+    "Children of TimeAdrian Tchaikovsky",
+    "Lost MoonJim Lovell, Jeffrey Kluger"
+   ]
+  },
+  {
+   "y": 2031,
+   "m": 3,
+   "k": [
+    "Gai-JinJames Clavell",
+    "Klara and the SunKazuo Ishiguro",
+    "The Wager: A Tale of Shipwreck, Mutiny and MurderDavid Grann"
+   ]
+  },
+  {
+   "y": 2031,
+   "m": 4,
+   "k": [
+    "Fool's FateRobin Hobb",
+    "A Short History of Nearly EverythingBill Bryson",
+    "Rendezvous with RamaArthur C. Clarke"
+   ]
+  },
+  {
+   "y": 2031,
+   "m": 5,
+   "k": [
+    "Children of RuinAdrian Tchaikovsky",
+    "The Obelisk GateN. K. Jemisin",
+    "King RatJames Clavell"
+   ]
+  },
+  {
+   "y": 2031,
+   "m": 6,
+   "k": [
+    "Service ModelAdrian Tchaikovsky",
+    "Dragon KeeperRobin Hobb",
+    "Midnight in ChernobylAdam Higginbotham"
+   ]
+  },
+  {
+   "y": 2031,
    "m": 7,
    "k": [
-    "The Obelisk GateN. K. Jemisin",
-    "Death's EndLiu Cixin",
-    "Lost MoonJim Lovell, Jeffrey Kluger"
+    "The Stone SkyN. K. Jemisin",
+    "Children of MemoryAdrian Tchaikovsky",
+    "The Sixth ExtinctionElizabeth Kolbert"
    ]
   },
   {
    "y": 2031,
    "m": 8,
    "k": [
-    "A Short History of Nearly EverythingBill Bryson",
-    "Golden FoolRobin Hobb",
-    "The Other ValleyScott Alexander Howard"
+    "Noble HouseJames Clavell",
+    "The Sports GeneDavid Epstein",
+    "A Wizard of EarthseaUrsula K. Le Guin"
    ]
   },
   {
    "y": 2031,
    "m": 9,
    "k": [
-    "The Blade ItselfJoe Abercrombie",
-    "GulagAnne Applebaum",
-    "Service ModelAdrian Tchaikovsky"
+    "Dragon HavenRobin Hobb",
+    "Children of StrifeAdrian Tchaikovsky",
+    "Death by Black HoleNeil deGrasse Tyson"
    ]
   },
   {
    "y": 2031,
    "m": 10,
    "k": [
-    "The Stone SkyN. K. Jemisin",
-    "Fool's FateRobin Hobb",
-    "The Wager: A Tale of Shipwreck, Mutiny and MurderDavid Grann"
+    "The Blade ItselfJoe Abercrombie",
+    "WhirlwindJames Clavell",
+    "The Tombs of AtuanUrsula K. Le Guin"
    ]
   },
   {
    "y": 2031,
    "m": 11,
    "k": [
-    "Before They Are HangedJoe Abercrombie",
-    "The Sixth ExtinctionElizabeth Kolbert",
-    "Empire of SilenceChristopher Ruocchio"
+    "City of DragonsRobin Hobb",
+    "StalinSimon Sebag Montefiore",
+    "The Other ValleyScott Alexander Howard"
    ]
   },
   {
    "y": 2032,
    "m": 0,
    "k": [
-    "Midnight in ChernobylAdam Higginbotham",
-    "Dragon KeeperRobin Hobb",
-    "Consider PhlebasIain M. Banks"
+    "Inverting the PyramidJonathan Wilson",
+    "The Farthest ShoreUrsula K. Le Guin",
+    "DuneFrank Herbert"
    ]
   },
   {
    "y": 2032,
    "m": 1,
    "k": [
-    "Last Argument of KingsJoe Abercrombie",
-    "Howling DarkChristopher Ruocchio",
-    "The Sports GeneDavid Epstein"
+    "Before They Are HangedJoe Abercrombie",
+    "Blood of DragonsRobin Hobb",
+    "The Last Emperor of MexicoEdward Shawcross"
    ]
   },
   {
    "y": 2032,
    "m": 2,
    "k": [
-    "Dragon HavenRobin Hobb",
-    "The Player of GamesIain M. Banks",
-    "Inverting the PyramidJonathan Wilson"
+    "TehanuUrsula K. Le Guin",
+    "Consider PhlebasIain M. Banks",
+    "Plagues upon the EarthKyle Harper"
    ]
   },
   {
    "y": 2032,
    "m": 3,
    "k": [
-    "Demon in WhiteChristopher Ruocchio",
-    "Death by Black HoleNeil deGrasse Tyson",
-    "Best Served ColdJoe Abercrombie"
+    "Bury My Heart at Wounded KneeDee Brown",
+    "Fool's AssassinRobin Hobb",
+    "Memory RescueDaniel G. Amen"
    ]
   },
   {
    "y": 2032,
    "m": 4,
    "k": [
-    "City of DragonsRobin Hobb",
-    "The Last Emperor of MexicoEdward Shawcross",
-    "Use of WeaponsIain M. Banks"
+    "Last Argument of KingsJoe Abercrombie",
+    "Endurance: A Year in Space, A Lifetime of DiscoveryScott Kelly, Margaret Lazarus Dean",
+    "The Player of GamesIain M. Banks"
    ]
   },
   {
    "y": 2032,
    "m": 5,
    "k": [
-    "Kingdoms of DeathChristopher Ruocchio",
-    "Bury My Heart at Wounded KneeDee Brown",
-    "The HeroesJoe Abercrombie"
+    "Tales From EarthseaUrsula K. Le Guin",
+    "Challenger: A True Story of Heroism and Disaster on the Edge of SpaceAdam Higginbotham",
+    "Empire of SilenceChristopher Ruocchio"
    ]
   },
   {
    "y": 2032,
    "m": 6,
    "k": [
-    "The State of the ArtIain M. Banks",
-    "Blood of DragonsRobin Hobb",
-    "Plagues upon the EarthKyle Harper"
+    "Fool's QuestRobin Hobb",
+    "Use of WeaponsIain M. Banks",
+    "Sources of PowerGary Klein"
    ]
   },
   {
    "y": 2032,
    "m": 7,
    "k": [
-    "Red CountryJoe Abercrombie",
-    "Ashes of ManChristopher Ruocchio",
-    "Endurance: A Year in Space, A Lifetime of DiscoveryScott Kelly, Margaret Lazarus Dean"
+    "Best Served ColdJoe Abercrombie",
+    "Howling DarkChristopher Ruocchio",
+    "The Other WindUrsula K. Le Guin"
    ]
   },
   {
@@ -1025,139 +1016,147 @@
    "m": 8,
    "k": [
     "The Count of Monte CristoAlexandre Dumas",
-    "Sources of PowerGary Klein",
-    "Rendezvous with RamaArthur C. Clarke"
+    "Into Thin AirJon Krakauer",
+    "The State of the ArtIain M. Banks"
    ]
   },
   {
    "y": 2032,
    "m": 9,
    "k": [
-    "Fool's AssassinRobin Hobb",
-    "ExcessionIain M. Banks",
-    "Sharp EndsJoe Abercrombie"
+    "Assassin's FateRobin Hobb",
+    "Demon in WhiteChristopher Ruocchio",
+    "Bringing Columbia HomeMichael D. Leinbach, Jonathan H. Ward"
    ]
   },
   {
    "y": 2032,
    "m": 10,
    "k": [
-    "Disquiet GodsChristopher Ruocchio",
-    "Empire of the VampireJay Kristoff",
-    "Memory RescueDaniel G. Amen"
+    "The HeroesJoe Abercrombie",
+    "GulagAnne Applebaum",
+    "ExcessionIain M. Banks"
    ]
   },
   {
    "y": 2032,
    "m": 11,
    "k": [
-    "Fool's QuestRobin Hobb",
-    "Challenger: A True Story of Heroism and Disaster on the Edge of SpaceAdam Higginbotham",
-    "InversionsIain M. Banks"
+    "BabelR. F. Kuang",
+    "Kingdoms of DeathChristopher Ruocchio",
+    "Carthage: A New HistoryEve MacDonald"
    ]
   },
   {
    "y": 2033,
    "m": 0,
    "k": [
-    "A Little HatredJoe Abercrombie",
-    "Bringing Columbia HomeMichael D. Leinbach, Jonathan H. Ward",
-    "Shadows Upon TimeChristopher Ruocchio"
+    "The Story of BirdsSteve Brusatte",
+    "Red CountryJoe Abercrombie",
+    "InversionsIain M. Banks"
    ]
   },
   {
    "y": 2033,
    "m": 1,
    "k": [
-    "Empire of the DamnedJay Kristoff",
-    "Look to WindwardIain M. Banks",
-    "Into Thin AirJon Krakauer"
+    "The Shadow of What Was LostJames Islington",
+    "Ashes of ManChristopher Ruocchio",
+    "Biological WarAnnie Jacobsen"
    ]
   },
   {
    "y": 2033,
    "m": 2,
    "k": [
-    "Assassin's FateRobin Hobb",
-    "The Trouble with PeaceJoe Abercrombie",
-    "Carthage: A New HistoryEve MacDonald"
+    "Sharp EndsJoe Abercrombie",
+    "Look to WindwardIain M. Banks",
+    "StalingradAntony Beevor"
    ]
   },
   {
    "y": 2033,
    "m": 3,
    "k": [
-    "MatterIain M. Banks",
-    "The Story of BirdsSteve Brusatte",
-    "The Daughters' WarChristopher Buehlman"
+    "Disquiet GodsChristopher Ruocchio",
+    "SPQRMary Beard",
+    "An Echo of Things to ComeJames Islington"
    ]
   },
   {
    "y": 2033,
    "m": 4,
    "k": [
-    "Empire of the DawnJay Kristoff",
-    "Biological WarAnnie Jacobsen",
-    "The Wisdom of CrowdsJoe Abercrombie"
+    "A Little HatredJoe Abercrombie",
+    "MatterIain M. Banks",
+    "The Daughters' WarChristopher Buehlman"
    ]
   },
   {
    "y": 2033,
    "m": 5,
    "k": [
-    "Surface DetailIain M. Banks",
-    "SPQRMary Beard",
-    "The Blacktongue ThiefChristopher Buehlman"
+    "Shadows Upon TimeChristopher Ruocchio",
+    "The Light of All That FallsJames Islington",
+    "Cello’s GateMaurice Africh"
    ]
   },
   {
    "y": 2033,
    "m": 6,
    "k": [
-    "The Great Change (and Other Lies)Joe Abercrombie",
-    "Cello’s GateMaurice Africh",
-    "The Shadow of What Was LostJames Islington"
+    "Surface DetailIain M. Banks",
+    "The Trouble with PeaceJoe Abercrombie",
+    "The Blacktongue ThiefChristopher Buehlman"
    ]
   },
   {
    "y": 2033,
    "m": 7,
    "k": [
-    "The Thrice-Bound FoolChristopher Buehlman",
-    "The Hydrogen SonataIain M. Banks",
-    "Because I Killed HimEdith Birde"
+    "The Will of the ManyJames Islington",
+    "Empire of the VampireJay Kristoff",
+    "MaliceJohn Gwynne"
    ]
   },
   {
    "y": 2033,
    "m": 8,
    "k": [
-    "An Echo of Things to ComeJames Islington",
-    "The Will of the ManyJames Islington",
-    "MaliceJohn Gwynne"
+    "The Hydrogen SonataIain M. Banks",
+    "The Thrice-Bound FoolChristopher Buehlman",
+    "The Wisdom of CrowdsJoe Abercrombie"
    ]
   },
   {
    "y": 2033,
    "m": 9,
    "k": [
-    "The Name of the WindPatrick Rothfuss",
+    "Empire of the DamnedJay Kristoff",
     "The Strength of the FewJames Islington",
-    "ValourJohn Gwynne"
+    "The Great Change (and Other Lies)Joe Abercrombie"
    ]
   },
   {
    "y": 2033,
    "m": 10,
    "k": [
-    "The Light of All That FallsJames Islington",
-    "RuinJohn Gwynne",
-    "The Wise Man's FearPatrick Rothfuss"
+    "ValourJohn Gwynne",
+    "The Name of the WindPatrick Rothfuss",
+    "Empire of the DawnJay Kristoff"
    ]
   },
   {
    "y": 2033,
    "m": 11,
+   "k": [
+    "The Wise Man's FearPatrick Rothfuss",
+    "RuinJohn Gwynne"
+   ]
+  },
+  {
+   "y": 2034,
+   "m": 0,
    "k": [
     "The Slow Regard of Silent ThingsPatrick Rothfuss",
     "WrathJohn Gwynne"
@@ -1165,7 +1164,7 @@
   },
   {
    "y": 2034,
-   "m": 0,
+   "m": 1,
    "k": [
     "A Time of DreadJohn Gwynne",
     "The Narrow Road Between DesiresPatrick Rothfuss"
@@ -1173,7 +1172,7 @@
   },
   {
    "y": 2034,
-   "m": 1,
+   "m": 2,
    "k": [
     "A Time of BloodJohn Gwynne",
     "The Lightning TreePatrick Rothfuss"
@@ -1181,7 +1180,7 @@
   },
   {
    "y": 2034,
-   "m": 2,
+   "m": 3,
    "k": [
     "A Time of CourageJohn Gwynne",
     "How Old Holly Came to BePatrick Rothfuss"
@@ -1189,21 +1188,21 @@
   },
   {
    "y": 2034,
-   "m": 3,
+   "m": 4,
    "k": [
     "The Shadow of the GodsJohn Gwynne"
    ]
   },
   {
    "y": 2034,
-   "m": 4,
+   "m": 5,
    "k": [
     "The Hunger of the GodsJohn Gwynne"
    ]
   },
   {
    "y": 2034,
-   "m": 5,
+   "m": 6,
    "k": [
     "The Fury of the GodsJohn Gwynne"
    ]
